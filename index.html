@@ -370,7 +370,7 @@ footer.wrap { padding-block: 10px 34px; color: var(--muted); font-size: .82rem; 
   <div class="wrap tabbar">
   <div class="tablist" role="tablist">
     <button class="tab" role="tab" data-tab="dashboard">Dashboard</button>
-    <button class="tab" role="tab" data-tab="cheat">Midterm cheat sheet</button>
+    <button class="tab" role="tab" data-tab="cheat">Final exam cheat sheet</button>
     <button class="tab" role="tab" data-tab="schedule">Schedule</button>
     <button class="tab" role="tab" data-tab="notes">Notes</button>
     <button class="tab" role="tab" data-tab="labs">Live diagrams</button>
@@ -443,8 +443,8 @@ footer.wrap { padding-block: 10px 34px; color: var(--muted); font-size: .82rem; 
 
 <!-- MIDTERM CHEAT SHEET -->
 <section class="panel" data-panel="cheat" hidden>
-  <div class="panel-head"><div style="display:grid;gap:6px"><h2>Midterm Cheat Sheet</h2><p class="muted">Wed Nov 4 · 11:00 a.m. · Room 7-383 · open book · every topic except Topic 6 · 10 true/false · 30 multiple choice · 1 essay of 6</p></div><div class="btn-row cs-noprint"><button class="btn" id="csPrint">Print</button><button class="btn" data-goto="notes" data-note="midterm-terms">All 247 terms</button><button class="btn" data-goto="notes" data-note="midterm">Essay model answers</button></div></div>
-  <div class="field cs-noprint" style="position:sticky;top:56px;z-index:5;background:var(--bg);padding:8px 0"><label class="label" for="csSearch">Search anything: cheat sheet, all notes, 247 terms, essay answers, practice questions</label><input id="csSearch" type="search" autocomplete="off" placeholder="Type any word or phrase (e.g. WES, bullwhip, 856, Hershey, three-way match)…" style="padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface-2)"><span class="muted" id="csCount" style="font-size:.85rem"></span></div>
+  <div class="panel-head"><div style="display:grid;gap:6px"><h2>Final Exam Cheat Sheet</h2><p class="muted">Final exam period Dec 7–18 (your date, time and room are in myStudentSystem) · open book · 30% · every topic, Weeks 1–12. Week 6 had no slides. The final's question format hasn't been confirmed here.</p></div><div class="btn-row cs-noprint"><button class="btn" id="csPrint">Print</button><button class="btn" data-goto="notes" data-note="midterm-terms">All terms</button><button class="btn" data-goto="notes" data-note="midterm">Essay model answers</button></div></div>
+  <div class="field cs-noprint" style="position:sticky;top:56px;z-index:5;background:var(--bg);padding:8px 0"><label class="label" for="csSearch">Search anything: cheat sheet, all notes, every term, essay answers, practice questions</label><input id="csSearch" type="search" autocomplete="off" placeholder="Type any word or phrase (e.g. WES, bullwhip, 856, Hershey, three-way match)…" style="padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface-2)"><span class="muted" id="csCount" style="font-size:.85rem"></span></div>
   <div id="csAll" class="cs-noprint" style="display:grid;gap:14px"></div>
   <div class="chips cs-noprint" id="csJumpRow"><span class="label" style="align-self:center">Jump to:</span><button class="chip-btn" data-csjump="cs-sheet">Cheat sheet</button><button class="chip-btn" data-csjump="cs-terms">Most important terms</button></div>
 
@@ -467,6 +467,12 @@ footer.wrap { padding-block: 10px 34px; color: var(--muted); font-size: .82rem; 
       <li><b>PPM</b> defects ÷ units × 1M → 50/100,000 = 500</li>
       <li><b>Weighted score</b> Σ score × weight (weights before bids)</li>
       <li><b>ATP</b> on hand + receipts − committed</li>
+      <li><b>OTIF</b> orders on time AND in full ÷ orders (5/10 = 50%) · <b>Fill rate</b> units shipped ÷ ordered (795/830 = 95.8%)</li>
+      <li><b>Turnover</b> COGS ÷ avg inventory · <b>Days of supply</b> ≈ 365 ÷ turns (12× ≈ 30 days)</li>
+      <li><b>Gross margin</b> (Rev − COGS) ÷ Rev = 36% · <b>SC cost %</b> SC cost ÷ Rev = 9%</li>
+      <li><b>CV</b> σ ÷ mean (24.2 ÷ 143.2 = 0.17; &lt;0.5 stable)</li>
+      <li><b>SMA(3)</b> 240 · <b>WMA</b> (.5/.3/.2) 242 · <b>SES</b> F + α(A − F) = 221.5 + .3 × 28.5 = 230</li>
+      <li><b>MAE</b> avg |e| 8.7 · <b>RMSE</b> √avg e² 9.1 · <b>MAPE</b> avg |e|/A 7.3% · <b>Bias</b> avg e +0.3 (+ = under-forecast)</li>
     </ul></div>
     <div class="cs-box"><h4>SCOR DS (Week 1)</h4><ul>
       <li><b>7:</b> Orchestrate · Plan · Order · Source · Transform · Fulfill · Return</li>
@@ -532,7 +538,38 @@ footer.wrap { padding-block: 10px 34px; color: var(--muted); font-size: .82rem; 
       <li>Tiers: maturing 35% · growth ~20% · emerging 10% · exponential (blockchain, IoT, VR, ML)</li>
       <li>Goal = end-to-end visibility · SaaS/PaaS/IaaS · TMS cloud before WMS</li>
     </ul></div>
-    <div class="cs-box cs-wide"><h4>Essay (pick 1 of 6): structure + the likely six</h4><ul>
+    <div class="cs-box"><h4>Week 11 · Data &amp; analytics</h4><ul>
+      <li><b>Forecasting</b> predicts · <b>demand mgmt</b> influences · <b>planning</b> acts. Demand planning → “One Plan” (7 steps)</li>
+      <li>Levels: strategic 1–5 yrs · tactical 3–18 mo (S&amp;OP) · operational days (SKU × location)</li>
+      <li>Principles: groups &gt; items · short &gt; long · simple often wins · always wrong</li>
+      <li>Random = noise · irregular = one-time explainable · independent (forecast) vs dependent (calculate)</li>
+      <li>Delphi = anonymous expert rounds · qualitative biased · quantitative slow to react</li>
+      <li>Data: structured · semi (JSON, EDI) · unstructured (emails)</li>
+      <li>Quality: accuracy · completeness · consistency · timeliness · validity · uniqueness · 1-10-100 rule</li>
+      <li>MDM golden record · owner / steward / custodian (IT) / consumer · ETL · warehouse vs lake vs lakehouse</li>
+      <li>Analytics: descriptive what · diagnostic why · predictive likely · prescriptive do</li>
+      <li>OTIF 50% vs fill 95.8% · perfect order count 83% vs multiply 84%</li>
+      <li>Balanced scorecard: financial (lagging) · customer · internal (pick accuracy) · learning &amp; growth (leading)</li>
+      <li>Heatmap = DC × week · 5–7 KPIs · bars from zero · Knight Capital: automatic controls</li>
+    </ul></div>
+    <div class="cs-box"><h4>Week 12 · Advanced analytics</h4><ul>
+      <li>Ladder: descriptive → diagnostic → predictive → prescriptive + <b>scenario</b> (what could happen)</li>
+      <li>Forecast = most likely future · scenarios = several plausible futures · <b>human in the loop</b></li>
+      <li>SMA (stable) · WMA (weights sum 1) · SES (α high = responsive) · Holt-Winters (trend + season; multiplicative for retail)</li>
+      <li>MAPE fails near zero → WAPE/MAE · bias + = under-forecast</li>
+      <li>Baseline → market intelligence → consensus (S&amp;OP) · <b>FVA</b>: do adjustments help?</li>
+      <li>Prescriptive = best decision (make 2,480, buy 520) · LP: variables · objective · constraints</li>
+      <li>LP assumptions: linearity · divisibility · <b>certainty</b> → sensitivity analysis</li>
+      <li><b>Shadow price</b> = value of 1 more unit ($28/hr) · 0 = spare · uniform fuel +20% = same plan</li>
+      <li>Calgary DC closes → 6,500 &lt; 7,700 = infeasible</li>
+      <li>8 wastes DOWNTIME · VSM: waiting between steps</li>
+    </ul></div>
+    <div class="cs-box cs-wide"><h4>Essay: structure + the likely prompts</h4><ul>
+      <li><b>Analytics consultant (Walmart):</b> data → descriptive → diagnostic → predictive → prescriptive → 5 KPIs → 3 challenges + fixes.</li>
+      <li><b>Data quality &amp; MDM:</b> 6 dimensions with examples → golden record → 4 roles → Target Canada / Knight Capital → go-live criterion.</li>
+      <li><b>Balanced scorecard:</b> 4 perspectives × 2 KPIs → bottom-up cause &amp; effect → lagging vs leading.</li>
+      <li><b>Forecasting &amp; accuracy:</b> SMA / WMA / SES / Holt-Winters → MAE, RMSE, MAPE, bias → baseline → consensus, FVA.</li>
+      <li><b>LP transportation:</b> variables (4×6) → objective → constraints → assumptions → shadow price &amp; scenarios.</li>
       <li><b>Structure:</b> define → walk the steps/layers in order → apply to their scenario → 2 KPIs / risks / trade-offs → conclude.</li>
       <li><b>WMS/WES/WCS:</b> question, horizon, users, failure for each → mixed DC = all three.</li>
       <li><b>Digital twin:</b> definition → model/shadow/twin → 5-step loop → network example → 2 limits.</li>
@@ -630,6 +667,35 @@ footer.wrap { padding-block: 10px 34px; color: var(--muted); font-size: .82rem; 
       <dt>End-to-end visibility</dt><dd>Goal of SC tech investment</dd>
       <dt>Exponential tier</dt><dd>Blockchain, IoT, VR, ML</dd>
       <dt>SaaS</dt><dd>Use a provider's app via browser</dd>
+    </dl></div>
+    <div class="cs-box"><h4>Week 11 · Data &amp; descriptive analytics</h4><dl class="cs-dl">
+      <dt>Demand management</dt><dd>Shaping and balancing demand, not just predicting it</dd>
+      <dt>One Plan</dt><dd>Consensus demand plan agreed in S&amp;OP</dd>
+      <dt>Dependent demand</dt><dd>Component demand calculated from the BOM</dd>
+      <dt>Delphi method</dt><dd>Anonymous expert rounds → consensus</dd>
+      <dt>Irregular variation</dt><dd>One-time, explainable event (remove it)</dd>
+      <dt>Semi-structured data</dt><dd>Tagged but flexible (JSON, EDI, XML)</dd>
+      <dt>Validity vs accuracy</dt><dd>Breaks a rule vs doesn't match reality</dd>
+      <dt>Golden record</dt><dd>One trusted record per entity (MDM)</dd>
+      <dt>Data steward</dt><dd>Defines rules, monitors and fixes data daily</dd>
+      <dt>Data lake</dt><dd>Raw data of any type, cheap at scale</dd>
+      <dt>Diagnostic analytics</dt><dd>Why did it happen? (drill-down, Pareto)</dd>
+      <dt>CV</dt><dd>σ ÷ mean: compares variability across SKUs</dd>
+      <dt>OTIF</dt><dd>Orders on time AND in full ÷ orders</dd>
+      <dt>Balanced scorecard</dt><dd>Financial, customer, internal process, learning &amp; growth</dd>
+    </dl></div>
+    <div class="cs-box"><h4>Week 12 · Advanced analytics</h4><dl class="cs-dl">
+      <dt>Scenario analysis</dt><dd>Explores several plausible futures</dd>
+      <dt>Exponential smoothing</dt><dd>F(t+1) = F(t) + α(A − F)</dd>
+      <dt>Holt-Winters</dt><dd>Level + trend + seasonality</dd>
+      <dt>RMSE</dt><dd>Penalizes large errors more than MAE</dd>
+      <dt>Bias</dt><dd>Average error; + = under-forecasting</dd>
+      <dt>Forecast value added</dt><dd>Do manual adjustments improve accuracy?</dd>
+      <dt>Prescriptive analytics</dt><dd>Recommends the best decision (LP)</dd>
+      <dt>Objective function</dt><dd>Linear formula to minimize cost / maximize profit</dd>
+      <dt>Shadow price</dt><dd>Value of one more unit of a constraint</dd>
+      <dt>Sensitivity analysis</dt><dd>Tests the certainty assumption</dd>
+      <dt>Eight wastes</dt><dd>DOWNTIME (defects … extra processing)</dd>
     </dl></div>
   </div>
 </section>
@@ -1406,8 +1472,8 @@ footer.wrap { padding-block: 10px 34px; color: var(--muted); font-size: .82rem; 
 </article>
 
 <article class="note" data-note="midterm-terms" hidden>
-  <header><span class="label">Midterm · open book · every topic except Topic 6</span><h2>Midterm Terminology</h2>
-  <p class="prose">Only the terms from topics on the midterm, grouped by topic in class order. Type in the box to filter everything at once, or tap a topic to jump to it.</p></header>
+  <header><span class="label">Final exam · open book · every topic</span><h2>Final Exam Terminology</h2>
+  <p class="prose">Every term from every topic, Weeks 1–12, grouped by topic in class order. Type in the box to filter everything at once, or tap a topic to jump to it.</p></header>
   <div class="field"><label class="label" for="mtSearch">Filter terms and definitions (e.g. WES, bullwhip, 856, shadow, CREST)</label><input id="mtSearch" type="search" autocomplete="off" placeholder="Type to filter…" style="padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--surface-2)"></div>
   <p class="muted" id="mtCount" style="margin:0"></p>
   <div class="chips" id="mtTopicJump"></div>
@@ -1415,9 +1481,9 @@ footer.wrap { padding-block: 10px 34px; color: var(--muted); font-size: .82rem; 
 </article>
 
 <article class="note" data-note="midterm-notes" hidden>
-  <header><span class="label">Midterm · open book · every topic except Topic 6</span><h2>Midterm Key Notes</h2>
+  <header><span class="label">Final exam · open book · every topic</span><h2>Final Exam Key Notes</h2>
   <p class="prose">The main points from each topic, nothing extra. Full notes for any topic are one tap away in the menu.</p></header>
-  <div class="chips" id="mtNotesJump"><span class="label" style="align-self:center">Jump to:</span><button class="chip-btn" data-jump="kn-scor">SCOR DS</button><button class="chip-btn" data-jump="kn-t1">Topic 1</button><button class="chip-btn" data-jump="kn-t2">Topic 2</button><button class="chip-btn" data-jump="kn-t3">Topic 3</button><button class="chip-btn" data-jump="kn-t4">Topic 4</button><button class="chip-btn" data-jump="kn-t5">Topic 5</button><button class="chip-btn" data-jump="kn-t7">Topic 7</button><button class="chip-btn" data-jump="kn-t8">Week 8 + reading</button></div>
+  <div class="chips" id="mtNotesJump"><span class="label" style="align-self:center">Jump to:</span><button class="chip-btn" data-jump="kn-scor">SCOR DS</button><button class="chip-btn" data-jump="kn-t1">Topic 1</button><button class="chip-btn" data-jump="kn-t2">Topic 2</button><button class="chip-btn" data-jump="kn-t3">Topic 3</button><button class="chip-btn" data-jump="kn-t4">Topic 4</button><button class="chip-btn" data-jump="kn-t5">Topic 5</button><button class="chip-btn" data-jump="kn-t7">Topic 7</button><button class="chip-btn" data-jump="kn-t8">Week 8 + reading</button><button class="chip-btn" data-jump="kn-t9">Week 11</button><button class="chip-btn" data-jump="kn-t10">Week 12</button></div>
   <section id="kn-scor"><h3>Week 1 · SCOR Digital Standard</h3><div class="prose"><ul>
     <li><b>SCOR DS</b> = ASCM's free, open-access, fully digital <b>reference model</b> (not software, not a method). Treats the supply chain as a synchronous <b>network</b>. Launched 2022 as a redesign, not “version 13”.</li>
     <li><b>7 processes:</b> Orchestrate, Plan, Order, Source, Transform, Fulfill, Return. From SCOR 12.0: <b>Enable → Orchestrate</b>, <b>Make → Transform</b>, <b>Deliver → Order + Fulfill</b>.</li>
@@ -1496,17 +1562,84 @@ footer.wrap { padding-block: 10px 34px; color: var(--muted); font-size: .82rem; 
     <li><b>UIC study:</b> goal of tech investment = <b>end-to-end visibility</b>. Tiers: maturing 35% (cloud, sensors, AS/RS) · growth ~20% (mobility, wearables, analytics) · emerging 10% (3D printing, drones) · exponential (blockchain, IoT, VR, ML).</li>
     <li><b>Examples:</b> GT Nexus cloud hub · UPS ORION analytics · Vuzix + SAP smart glasses · Zebra RFID · SAP HANA in-memory. SaaS on PaaS on IaaS. TMS moved to cloud before WMS.</li>
   </ul></div></section>
+  <section id="kn-t9"><h3>Week 11 · SC Data Management &amp; Descriptive / Predictive Analytics</h3><div class="prose"><ul>
+    <li><b>Forecasting</b> predicts · <b>demand management</b> influences (promotions, pricing) · <b>planning</b> acts. Demand planning: 7 steps from gather data to continuous improvement → the <b>One Plan</b> in S&amp;OP.</li>
+    <li><b>Forecast levels:</b> strategic (1–5+ yrs, sales $) · tactical (3–18 months, families, S&amp;OP) · operational (days–weeks, SKU × location). Principles: rarely perfect · groups beat items · short beats long · simple often beats complex.</li>
+    <li><b>Time series:</b> trend, seasonal, cyclical, random (noise), irregular (one-time, explainable). <b>Independent</b> demand is forecast; <b>dependent</b> is calculated (BOM).</li>
+    <li><b>Qualitative</b> (Delphi, surveys, executive opinion: responsive but biased) vs <b>quantitative</b> (time series, smoothing, regression: objective but slow to react). Combine them.</li>
+    <li><b>Data:</b> structured / semi-structured / unstructured. <b>Quality:</b> accuracy, completeness, consistency, timeliness, validity, uniqueness. <b>1-10-100 rule.</b></li>
+    <li><b>MDM</b> = one golden record; roles owner / steward / custodian / consumer; governance; <b>ETL</b> into a warehouse (trusted KPIs), lake (raw) or lakehouse.</li>
+    <li><b>Four analytics types</b> (what, why, likely, should). <b>Descriptive stats:</b> median for skew, CV = σ ÷ mean, percentiles, outliers.</li>
+    <li><b>KPIs:</b> OTIF (orders), fill rate (units), turnover, days of supply, cycle time, cash-to-cash, gross margin, SC cost %. OTIF 50% vs fill 95.8%. Perfect order: count (83%) not multiply.</li>
+    <li><b>Balanced scorecard:</b> financial (lagging), customer, internal process, learning &amp; growth (leading). <b>Benchmarking:</b> APQC, Gartner, SCOR. <b>Dashboards:</b> right chart, 5–7 KPIs, context, highlight exceptions.</li>
+    <li><b>Failures:</b> Target Canada (master data) · Knight Capital (≈US$440M in under an hour; automatic controls).</li>
+  </ul></div></section>
+  <section id="kn-t10"><h3>Week 12 · Advanced Supply Chain Analytics</h3><div class="prose"><ul>
+    <li><b>Analytics ladder</b> + <b>scenario analysis</b>. Data → predict → optimize → stress-test → decide. <b>Human in the loop.</b></li>
+    <li><b>Methods:</b> SMA (240) · WMA (242) · SES F + α(A − F) (230) · Holt-Winters (level, trend, season; multiplicative for retail).</li>
+    <li><b>Accuracy:</b> MAE 8.7 · RMSE 9.1 (big errors) · MAPE 7.3% (fails near zero) · bias +0.3 (+ = under-forecast).</li>
+    <li><b>Demand planning:</b> statistical baseline → market intelligence → consensus; measure <b>forecast value added</b>. Walmart: AI at scale.</li>
+    <li><b>Prescriptive / LP:</b> decision variables, objective, constraints; assumptions linearity, divisibility, certainty → sensitivity analysis. <b>Shadow price</b>; uniform fuel rise doesn't change the plan.</li>
+    <li><b>Lean:</b> 8 wastes (DOWNTIME); value stream mapping finds waiting between steps.</li>
+  </ul></div></section>
 </article>
 
 <article class="note" data-note="midterm" hidden>
-  <header><span class="label">Midterm · Wed Nov 4 · 11:00 a.m. · Room 7-383 · open book · 20%</span><h2>Midterm: Essays, Formulas &amp; Traps</h2>
-  <p class="prose">The six most likely essays with model answers, then the formula sheet, lists, mixed-up pairs and true/false traps. Terms are in <b>Midterm Terminology</b>; the main points per topic are in <b>Midterm Key Notes</b>.</p></header>
-  <div class="callout info"><span class="label">What the instructor confirmed</span><b>Covers every topic from class except Topic 6 (AI &amp; Intelligent Supply Chains).</b> <b>10 true/false</b> · <b>30 multiple choice</b> · <b>short essay: answer any 1 of 6</b> · <b>open book</b>.</div>
-  <div class="callout"><span class="label">Open-book strategy</span>Open book doesn't mean time to look everything up. <b>1</b> Answer every question you know first and flag the rest. <b>2</b> Look up only the flagged ones, using the Midterm Terminology filter or Ctrl+F (⌘F on a Mac). <b>3</b> For the essay, choose the prompt you've prepared, open its model answer below, and write it in your own words <b>applied to their scenario</b>. If you have the usual 80-minute class period, a rough split is ~5 min true/false, ~35 min multiple choice, ~25 min essay, ~10 min checking.</div>
-  <div class="chips" id="mtJump"><span class="label" style="align-self:center">Jump to:</span><button class="chip-btn" data-goto="notes" data-note="midterm-terms">Terminology</button><button class="chip-btn" data-goto="notes" data-note="midterm-notes">Key notes</button><button class="chip-btn" data-jump="mt-essays">6 likely essays</button><button class="chip-btn" data-jump="mt-weeks">Each topic</button><button class="chip-btn" data-jump="mt-formulas">Formulas</button><button class="chip-btn" data-jump="mt-lists">Lists &amp; sequences</button><button class="chip-btn" data-jump="mt-pairs">Mixed-up pairs</button><button class="chip-btn" data-jump="mt-tf">True/false traps</button></div>
-  <div class="btn-row"><button class="btn primary" data-goto="quiz" data-quizscope="mid" data-quizformat="mock">Practice midterm (10 + 30)</button><button class="btn" data-goto="quiz" data-quizscope="mid" data-quizformat="essay">Practise essays</button><button class="btn" data-goto="cards" data-cardscope="mid">Midterm flashcards</button></div>
-  <section id="mt-essays"><h3>The 6 most likely essays, with model answers</h3>
-  <p class="prose">You answer <b>1 of 6</b>. These are the prompts most likely to appear, one per topic area, based on both mock quizzes and each lecture's discussion questions. Prepare two so you have a backup. Open one to see a full point-form answer you can adapt.</p>
+  <header><span class="label">Final exam · Dec 7–18 · open book · 30% · check your date, time and room in myStudentSystem</span><h2>Final Exam: Essays, Formulas &amp; Traps</h2>
+  <p class="prose">The most likely essays with model answers, then the formula sheet, lists, mixed-up pairs and true/false traps, for every topic in Weeks 1–12. Terms are in <b>Final Exam Terminology</b>; the main points per topic are in <b>Final Exam Key Notes</b>.</p></header>
+  <div class="callout info"><span class="label">What's known about the final</span>It's <b>open book</b> and worth <b>30%</b>. Its exact format and scope haven't been shared here, so this guide covers <b>every topic, Weeks 1–12</b>. For reference, the midterm was 10 true/false, 30 multiple choice and 1 essay out of 6, and excluded Topic 6 (which had no slides).</div>
+  <div class="callout"><span class="label">Open-book strategy</span>Open book doesn't mean time to look everything up. <b>1</b> Answer every question you know first and flag the rest. <b>2</b> Look up only the flagged ones, using the Final Exam Terminology filter, the top-right search or Ctrl+F (⌘F on a Mac). <b>3</b> For the essay, choose the prompt you've prepared, open its model answer below, and write it in your own words <b>applied to their scenario</b>. Leave time for the essay, and finish with a few minutes to check answers.</div>
+  <div class="chips" id="mtJump"><span class="label" style="align-self:center">Jump to:</span><button class="chip-btn" data-goto="notes" data-note="midterm-terms">Terminology</button><button class="chip-btn" data-goto="notes" data-note="midterm-notes">Key notes</button><button class="chip-btn" data-jump="mt-essays">Likely essays</button><button class="chip-btn" data-jump="mt-weeks">Each topic</button><button class="chip-btn" data-jump="mt-formulas">Formulas</button><button class="chip-btn" data-jump="mt-lists">Lists &amp; sequences</button><button class="chip-btn" data-jump="mt-pairs">Mixed-up pairs</button><button class="chip-btn" data-jump="mt-tf">True/false traps</button></div>
+  <div class="btn-row"><button class="btn primary" data-goto="quiz" data-quizscope="fin" data-quizformat="mock">Practice final (20 + 40)</button><button class="btn" data-goto="quiz" data-quizscope="fin" data-quizformat="essay">Practise essays</button><button class="btn" data-goto="cards" data-cardscope="fin">All flashcards</button></div>
+  <section id="mt-essays"><h3>The most likely essays, with model answers</h3>
+  <p class="prose">These are the prompts most likely to appear, based on both mock quizzes, each lecture's discussion questions and the Week 11–12 case activities. The newest material (Weeks 11–12) comes first. Prepare two or three so you have backups. Open one to see a full point-form answer you can adapt.</p>
+  <details class="mt-essay" open><summary><b>A · Analytics consultant: the four types of analytics</b> <span class="muted">(Week 11 · Walmart case)</span></summary>
+  <p class="muted">“A retailer's regional network has stockouts of fast sellers, excess slow movers, rising transport costs, late deliveries and poor supplier visibility. As the analytics consultant, explain how descriptive, diagnostic, predictive and prescriptive analytics would help, name five KPIs and three challenges.”</p>
+  <ul>
+    <li><b>Intro:</b> SC analytics turns data into decisions; the four types are complementary and answer different questions. Data creates value only when a decision changes.</li>
+    <li><b>Data to collect:</b> POS and e-commerce sales, inventory by DC and store, purchase orders and supplier deliveries, shipments and costs (TMS), external drivers (weather, events, promotions), master data.</li>
+    <li><b>Descriptive (what happened?):</b> dashboards of stockouts, inventory by SKU, transport cost per unit, supplier on-time.</li>
+    <li><b>Diagnostic (why?):</b> drill-down and Pareto: late replenishment, poor forecasts, bad master data, a few slow carriers or suppliers.</li>
+    <li><b>Predictive (what's likely?):</b> time-series / ML demand forecasts using drivers; predict supplier delays and shortages.</li>
+    <li><b>Prescriptive (what should we do?):</b> LP with Solver to allocate inventory across DCs and choose routes at minimum cost.</li>
+    <li><b>Five KPIs:</b> OTIF · fill rate / in-stock rate · inventory turnover or days of supply · transport cost per unit · supplier on-time delivery (or forecast accuracy).</li>
+    <li><b>Technology:</b> AI/ML, IoT/RFID, cloud, BI dashboards (Power BI).</li>
+    <li><b>Three challenges → solutions:</b> poor data quality → governance and MDM · data silos → integrate ERP/WMS/TMS · skills shortage or resistance → training and change management.</li>
+  </ul></details>
+  <details class="mt-essay"><summary><b>B · Data quality, MDM &amp; governance</b> <span class="muted">(Week 11)</span></summary>
+  <ul>
+    <li><b>MDM:</b> keeping critical shared data accurate, consistent, complete, standardized and accessible; one <b>golden record</b> per item, vendor and customer. Master data is reused in every transaction, so one error repeats thousands of times.</li>
+    <li><b>Six dimensions:</b> accuracy (phantom inventory) · completeness (missing weights) · consistency (cases vs eaches) · timeliness (stale lead times) · validity (ship before order) · uniqueness (duplicate suppliers).</li>
+    <li><b>Roles:</b> data owner (accountable leader) · steward (rules, monitoring, fixes) · custodian (IT) · consumer (uses and reports).</li>
+    <li><b>Governance:</b> standards, access controls, quality rules, security, auditing; validate at capture (1-10-100 rule).</li>
+    <li><b>Failures:</b> Target Canada (bad item master → empty shelves, full DCs) · Knight Capital (≈US$440M lost: controls must be automatic).</li>
+    <li><b>Conclude:</b> data quality is a go-live criterion; analytics and AI are only as good as the data.</li>
+  </ul></details>
+  <details class="mt-essay"><summary><b>C · Supply chain balanced scorecard</b> <span class="muted">(Week 11)</span></summary>
+  <ul>
+    <li><b>Definition:</b> a strategic performance framework (Kaplan &amp; Norton, 1992) that balances financial results with the drivers of future performance.</li>
+    <li><b>Financial:</b> SC cost % of revenue, carrying cost, cash-to-cash · <b>Customer:</b> OTIF, perfect order, satisfaction · <b>Internal process:</b> cycle time, forecast accuracy, pick accuracy · <b>Learning &amp; growth:</b> training, analytics skills, data quality.</li>
+    <li><b>Cause and effect, bottom-up:</b> better skills and data → better processes → better customer outcomes → better financial results. Financial = lagging; the others = leading.</li>
+    <li><b>vs traditional:</b> balances cost with service, long-term, cross-functional; avoids local optimization (cheapest supplier who delivers late).</li>
+    <li><b>Build:</b> 3–4 KPIs per perspective, a target and owner each, 12–16 measures on one page. <b>Limits:</b> choosing KPIs, data visibility, conflicting objectives, metric fixation.</li>
+  </ul></details>
+  <details class="mt-essay"><summary><b>D · Forecasting methods &amp; accuracy</b> <span class="muted">(Weeks 11–12)</span></summary>
+  <ul>
+    <li><b>Why:</b> reduce uncertainty, drive S&amp;OP, set safety stock (from forecast error), plan capacity. Principles: rarely perfect, groups beat items, short beats long, simple often wins.</li>
+    <li><b>Qualitative</b> (Delphi, market research, executive opinion) vs <b>quantitative</b> (time series, smoothing, regression): combine a statistical baseline with judgment.</li>
+    <li><b>SMA</b> = average of last n (stable demand; 240) · <b>WMA</b> = weights sum to 1 (242) · <b>SES</b> = F + α(A − F) (230) · <b>Holt-Winters</b> = level, trend, seasonality.</li>
+    <li><b>Accuracy:</b> MAE (units, 8.7) · RMSE (big errors, 9.1) · MAPE (%, 7.3%; misleading near zero) · bias (+ = under-forecasting). Check both accuracy and bias.</li>
+    <li><b>Process:</b> statistical baseline → market intelligence → consensus in S&amp;OP; measure forecast value added; human in the loop with AI tools.</li>
+  </ul></details>
+  <details class="mt-essay"><summary><b>E · Prescriptive analytics: LP transportation model</b> <span class="muted">(Weeks 11–12 · Solver lab)</span></summary>
+  <ul>
+    <li><b>Prescriptive</b> recommends the best decision, not just a prediction (make 2,480, buy 520 vs “demand ≈ 4,800”).</li>
+    <li><b>Decision variables:</b> units shipped from each DC to each region (4 × 6 = 24) · <b>Objective:</b> minimize SUMPRODUCT(cost, shipments) · <b>Constraints:</b> row sums ≤ capacity, column sums = demand, ≥ 0. Solver: Simplex LP.</li>
+    <li><b>Assumptions:</b> linearity, divisibility, certainty, so run <b>sensitivity analysis</b>.</li>
+    <li><b>Shadow price:</b> value of one more unit of capacity (0 = spare). <b>Scenarios:</b> Calgary closes → infeasible (6,500 &lt; 7,700); BC demand +30%; a uniform fuel rise doesn't change the plan.</li>
+    <li><b>Conclude:</b> managers decide; the model informs (human in the loop).</li>
+  </ul></details>
+  <p class="prose" style="margin-top:6px"><b>Earlier topics</b> (from the midterm):</p>
   <details class="mt-essay" open><summary><b>1 · Warehouse software: WMS vs WES vs WCS</b> <span class="muted">(Topic 7 · on the Quiz 2 mock)</span></summary>
   <p class="muted">“Explain the roles of the WMS, WES and WCS: the question each answers, its time horizon, users and what happens if it fails. Recommend a combination for a given DC.”</p>
   <ul>
@@ -1618,7 +1751,9 @@ footer.wrap { padding-block: 10px 34px; color: var(--muted); font-size: .82rem; 
     <tr><td>3</td><td><a href="#notes" data-goto="notes" data-note="t3">Risk, Resilience &amp; Sustainability</a></td><td>Resilience = <b>limit impact, recover, adapt</b>, not prevent everything; efficiency creates vulnerability</td><td>Risk → disruption → crisis; efficiency practices and their trade-offs; TBL; unintended consequences; third-party cyber risk</td></tr>
     <tr><td>4</td><td><a href="#notes" data-goto="notes" data-note="t4">Enterprise Systems 1</a></td><td>ERP is the integrated <b>system of record</b>: plan / execute / record</td><td>Bullwhip 4 causes + cures; MRP → MRP II → ERP → SCM → cloud; one goods receipt updates everything; EDI codes; Hershey, Nike, Target Canada; KPI formulas</td></tr>
     <tr><td>5</td><td><a href="#notes" data-goto="notes" data-note="t5">Enterprise Systems 2: Beyond ERP</a></td><td><b>ERP is the backbone, not the whole skeleton</b>: specialized systems fill its gaps, joined by integration</td><td>ERP gaps → APS, WMS, TMS, MES, CRM/SRM, SCEM; n(n−1)/2; EDI vs API vs portal; master data rules; APS vs MRP; S&amp;OP; P2P &amp; 3-way match; ATP vs CTP; perfect order; OEE; weighted matrix; payback/ROI</td></tr>
-    <tr><td>6</td><td>AI &amp; Intelligent SCs</td><td colspan="2"><b>Not on the midterm.</b></td></tr>
+    <tr><td>6</td><td>AI &amp; Intelligent SCs</td><td colspan="2">No slide deck; AI points appear inside other topics (section below).</td></tr>
+    <tr><td>11</td><td><a href="#notes" data-goto="notes" data-note="t9">Data &amp; descriptive analytics</a></td><td>Data creates value only through decisions; quality and MDM first</td><td>Demand mgmt vs forecasting; forecast levels &amp; principles; data quality dimensions; MDM roles; ETL; four analytics types; CV; OTIF vs fill rate; balanced scorecard; charts</td></tr>
+    <tr><td>12</td><td><a href="#notes" data-goto="notes" data-note="t10">Advanced analytics</a></td><td>Predict → optimize → stress-test → decide (human in the loop)</td><td>SMA/WMA/SES/Holt-Winters; MAE/RMSE/MAPE/bias; FVA; LP parts &amp; assumptions; shadow price; scenarios; lean wastes</td></tr>
     <tr><td>7</td><td><a href="#notes" data-goto="notes" data-note="t7">Automation, Smart Mfg &amp; Twins</a></td><td>Automation = hands, smart manufacturing = senses and nerves, twins = memory and foresight</td><td>Automation levels 1–4; WMS vs WES vs WCS; 5-layer stack; ISA-95 and IT vs OT; 4 maintenance strategies; OEE; model vs shadow vs twin; twin loop; barriers, pilot purgatory</td></tr>
     <tr><td>8</td><td><a href="#notes" data-goto="notes" data-note="t8">Picking tech &amp; RFID</a> + <a href="#notes" data-goto="notes" data-note="tech">Ch. 2 reading</a></td><td>Accuracy and visibility: <b>first-time right</b>; visibility is the goal of tech investment</td><td>Paper → RF → pick-to-light → voice; voice pros and cost; RFID limits and tag prices; 4 technology tiers and %; the ten technologies and their examples</td></tr>
   </tbody></table></div></section>
@@ -1639,6 +1774,20 @@ footer.wrap { padding-block: 10px 34px; color: var(--muted); font-size: .82rem; 
     <tr><td>Three-way match</td><td>PO = goods receipt = invoice (within tolerance)</td><td>PO 100 × $10, received 95, invoiced 100 → fails; block or pay $950</td></tr>
     <tr><td>Supplier TCO</td><td>Price + freight/duties + carrying + quality + risk</td><td>A quotes $6.00 → $8.80 total; B quotes $7.20 → $7.85. B wins.</td></tr>
     <tr><td>OEE as hidden capacity</td><td>New OEE ÷ old OEE</td><td>Bottleneck 60% → 70% = 70 ÷ 60 ≈ +1/6 output</td></tr>
+    <tr><td>OTIF</td><td>Orders on time AND in full ÷ orders</td><td>5 of 10 = 50% (on time 80%, in full 70%)</td></tr>
+    <tr><td>Fill rate (units)</td><td>Units shipped ÷ units ordered</td><td>795 ÷ 830 = 95.8%</td></tr>
+    <tr><td>Order cycle time</td><td>Average (delivered − ordered)</td><td>47 ÷ 10 = 4.7 days</td></tr>
+    <tr><td>Days of supply</td><td>Avg inventory ÷ daily usage ≈ 365 ÷ turns</td><td>12 turns ≈ 30 days</td></tr>
+    <tr><td>Gross margin</td><td>(Revenue − COGS) ÷ revenue</td><td>(50M − 32M) ÷ 50M = 36%</td></tr>
+    <tr><td>SC cost % of revenue</td><td>Total SC cost ÷ revenue</td><td>4.5M ÷ 50M = 9%</td></tr>
+    <tr><td>Coefficient of variation</td><td>σ ÷ mean</td><td>24.2 ÷ 143.2 = 0.17 (stable)</td></tr>
+    <tr><td>Outlier fence</td><td>Q3 + 1.5 × IQR</td><td>146.25 + 1.5 × 15.25 = 169.1 → 210 is an outlier</td></tr>
+    <tr><td>SMA (n = 3)</td><td>Average of last 3</td><td>(240 + 230 + 250) ÷ 3 = 240</td></tr>
+    <tr><td>WMA</td><td>Σ weight × demand (weights sum to 1)</td><td>.5 × 250 + .3 × 230 + .2 × 240 = 242</td></tr>
+    <tr><td>Exponential smoothing</td><td>F(t+1) = F(t) + α(A(t) − F(t))</td><td>221.5 + .3 × (250 − 221.5) = 230</td></tr>
+    <tr><td>MAE / RMSE</td><td>avg |e| / √avg e²</td><td>52 ÷ 6 = 8.7 / √82.3 = 9.1</td></tr>
+    <tr><td>MAPE / bias</td><td>avg |e| ÷ A × 100 / avg e</td><td>7.3% / +0.3 (+ = under-forecast)</td></tr>
+    <tr><td>WAPE / tracking signal</td><td>Σ|e| ÷ ΣA / Σe ÷ MAD</td><td>Standard definitions (not on the uploaded slides); TS beyond ±4 = biased</td></tr>
   </tbody></table></div>
   <p class="prose muted">Check any of these with the <a href="#labs" data-goto="labs" data-lab="oee">live calculators</a>.</p></section>
   <section id="mt-lists"><h3>Lists and sequences</h3>
@@ -1679,6 +1828,19 @@ footer.wrap { padding-block: 10px 34px; color: var(--muted); font-size: .82rem; 
     <tr><td>Pilot to scale</td><td>Prioritize → Pilot → Prove → Standardize → Scale</td></tr>
     <tr><td>Picking technology</td><td>Paper → RF scanner → Pick-to-light → Voice</td></tr>
     <tr><td>UIC technology tiers</td><td>Maturing (35%) → Growth (~20%) → Emerging (10%) → Exponential (new)</td></tr>
+    <tr><td>Demand planning (7)</td><td>Gather data → measure &amp; clean → baseline → planner review → validate → approve &amp; submit → continuous improvement</td></tr>
+    <tr><td>Forecasting process</td><td>Decide what to forecast → collect &amp; analyze → explore patterns → select method → generate &amp; validate → monitor accuracy</td></tr>
+    <tr><td>Forecast levels</td><td>Strategic (1–5+ yrs) → tactical (3–18 months) → operational (days–weeks)</td></tr>
+    <tr><td>Time-series characteristics</td><td>Trend · seasonal · cyclical · random · irregular</td></tr>
+    <tr><td>Data quality (6)</td><td>Accuracy · completeness · consistency · timeliness · validity · uniqueness</td></tr>
+    <tr><td>Data lifecycle</td><td>Capture → store → integrate → cleanse → analyze &amp; share → archive</td></tr>
+    <tr><td>Data roles</td><td>Owner · steward · custodian · consumer</td></tr>
+    <tr><td>Balanced scorecard</td><td>Financial · customer · internal process · learning &amp; growth</td></tr>
+    <tr><td>Benchmarking</td><td>Select KPIs → peer group → align definitions → measure gap → prioritize</td></tr>
+    <tr><td>Decision support</td><td>Data → predict → optimize → stress-test → decide</td></tr>
+    <tr><td>Demand planning process</td><td>Statistical baseline → market intelligence → consensus forecast</td></tr>
+    <tr><td>LP parts</td><td>Decision variables · objective function · constraints</td></tr>
+    <tr><td>Eight wastes</td><td>Defects · Overproduction · Waiting · Non-utilized talent · Transportation · Inventory · Motion · Extra processing</td></tr>
   </tbody></table></div></section>
   <section id="mt-pairs"><h3>Pairs people mix up</h3>
   <div class="table-scroll"><table><thead><tr><th>Pair</th><th>The difference</th></tr></thead><tbody>
@@ -1706,6 +1868,21 @@ footer.wrap { padding-block: 10px 34px; color: var(--muted); font-size: .82rem; 
     <tr><td>RPA vs intelligent automation vs agentic AI</td><td>Rule-based clicks · + OCR/ML for messy documents · agents plan multi-step tasks with human approval</td></tr>
     <tr><td>Speaker-independent vs dependent</td><td>Works for anyone vs trained on each worker's voice</td></tr>
     <tr><td>SaaS vs PaaS vs IaaS</td><td>Use an app · build on a platform · rent virtual hardware</td></tr>
+    <tr><td>Forecasting vs demand management vs planning</td><td>Predict · influence · act</td></tr>
+    <tr><td>Independent vs dependent demand</td><td>Finished goods: forecast · components: calculate from BOM</td></tr>
+    <tr><td>Random vs irregular variation</td><td>Unexplained noise · one-time explainable event (remove it)</td></tr>
+    <tr><td>Qualitative vs quantitative</td><td>Judgment, responsive, biased · data, objective, slow to react</td></tr>
+    <tr><td>Invalid vs inaccurate data</td><td>Breaks a rule (negative lead time) · follows rules but wrong (10 vs 20 days)</td></tr>
+    <tr><td>Data owner vs steward vs custodian</td><td>Accountable leader · daily rules &amp; fixes · IT platforms &amp; security</td></tr>
+    <tr><td>Warehouse vs lake vs lakehouse</td><td>Structured, trusted KPIs · raw any-type data · both</td></tr>
+    <tr><td>Descriptive vs diagnostic vs predictive vs prescriptive</td><td>What · why · what's likely · what to do</td></tr>
+    <tr><td>OTIF vs fill rate</td><td>Orders on time and complete · units shipped</td></tr>
+    <tr><td>Lagging vs leading indicators</td><td>Financial results · learning &amp; process drivers</td></tr>
+    <tr><td>Forecasting vs scenario analysis</td><td>Most likely future · several plausible futures</td></tr>
+    <tr><td>MAE vs RMSE vs MAPE</td><td>Units · penalizes big errors · % (fails near zero)</td></tr>
+    <tr><td>Positive vs negative bias</td><td>Under-forecasting · over-forecasting (e = actual − forecast)</td></tr>
+    <tr><td>Additive vs multiplicative seasonality</td><td>Fixed swings · swings grow with volume</td></tr>
+    <tr><td>Predictive vs prescriptive</td><td>“Demand ≈ 4,800” · “make 2,480, buy 520”</td></tr>
   </tbody></table></div></section>
   <section><h3>AI points inside other topics</h3>
   <p class="prose muted">Topic 6 itself is not on the midterm, but these AI points were taught inside Topics 1, 2, 5 and 7, so they can still come up.</p>
@@ -1725,6 +1902,224 @@ footer.wrap { padding-block: 10px 34px; color: var(--muted); font-size: .82rem; 
     <li><b>Swapped definitions are false:</b> two-way match “PO vs goods receipt” (it's PO vs invoice); the first selection step is “evaluate alternatives” (it's define the problem); AGVs “navigate freely” (that's AMRs).</li>
     <li><b>Balanced trade-off statements are usually true:</b> EDI stays important as APIs grow; cobots still need redesign and safety analysis; third-party cyber is part of SC risk; heavy ERP customization makes upgrades harder; one bad unit of measure breaks MRP, billing, WMS and TMS.</li>
   </ul></div></section>
+</article>
+
+<article class="note" data-note="t9" hidden>
+  <header><span class="label">Week 11 · Topic 9 · Nov 16 &amp; 18 · slides “Week 11” (Modules 8–9) · Quiz 3 &amp; final</span><h2>SC Data Management &amp; Descriptive / Predictive Analytics</h2>
+  <p class="prose">Four big ideas: <b>demand management</b> shapes demand while <b>forecasting</b> predicts it; <b>data quality and master data</b> decide whether any analytics can be trusted; <b>four types of analytics</b> (descriptive, diagnostic, predictive, prescriptive); and <b>KPIs, the balanced scorecard and dashboards</b> to measure and communicate performance. “Data creates value only through decisions.”</p></header>
+  <section><h3>Demand management &amp; demand planning</h3>
+  <div class="prose"><ul>
+    <li><b>Demand management:</b> tailoring capacity to demand variations, or managing the <i>level</i> of demand through marketing or SCM levers. Broader and more strategic: <b>shaping</b> demand (not just predicting it), balancing demand with supply, managing the order fulfilment cycle, cross-functional alignment. Key question: “How do we predict, influence &amp; respond to demand?”</li>
+    <li><b>Forecasting</b> = predicting future events · <b>Demand management</b> = influencing demand (promotions, advertising, pricing) · <b>Planning</b> = selecting actions in anticipation of the forecast. Classic failure: a promotion the forecast never heard about.</li>
+    <li><b>Demand planning:</b> the forecasting-focused part. Statistical forecast from sales history + market intelligence, seasonality, trends; driven by sales &amp; marketing, presented in S&amp;OP; produces the <b>“One Plan”</b>. Answers what, how many, when, where to sell, how to distribute, at what cost. Works at <b>product family</b> level; objective: satisfy the forecast at <b>minimum cost</b> and avoid short-sighted day-to-day scheduling.</li>
+  </ul></div>
+  <div class="flow"><span>1 Gather data</span><i>→</i><span>2 Measure &amp; clean</span><i>→</i><span>3 Baseline forecast</span><i>→</i><span>4 Planner review</span><i>→</i><span>5 Validate</span><i>→</i><span>6 Approve &amp; submit</span><i>→</i><span>7 Continuous improvement</span></div>
+  <div class="prose"><ul>
+    <li><b>Core components:</b> forecasting <i>predicts</i> · demand analysis <i>explains</i> · supply planning <i>prepares capacity</i> · S&amp;OP <i>aligns everyone on one plan</i>.</li>
+    <li><b>Benefits:</b> one game plan with one set of numbers, better forecasts, better partner relationships, supply scheduled on real demand, optimized capacity, efficient cash flow, better service. <b>Challenges:</b> data quality and clean-up, item (re)classification, forecast accuracy, assumptions, poor communication, no measurement or continuous improvement (mostly data and people, not maths).</li>
+    <li><b>Forecast objectives:</b> short-term (pricing, sales control, cash flow, material flow, labour, production plans) vs long-term (visibility, labour and financial planning, expansion).</li>
+  </ul></div></section>
+  <section><h3>Forecasting fundamentals</h3>
+  <div class="prose"><ul>
+    <li><b>Forecasting:</b> projecting variables into the future; a prediction under given constraints; estimating demand to avoid both <b>under- and over-production</b>.</li>
+    <li><b>Independent demand</b> (finished goods: forecast it) vs <b>dependent demand</b> (components driven by it: <i>calculate</i> it from the BOM, MRP logic).</li>
+    <li><b>Principles:</b> forecasts are rarely perfect (give a range) · more accurate for <b>groups than items</b> (aggregation effect) · more accurate for <b>shorter horizons</b> · <b>simple often beats complex</b> (M-competitions) · statistics needs judgment for promotions, new products and disruptions.</li>
+    <li><b>Concepts:</b> planning horizon (how far) · time bucket (day, week, month) · time series (observations over time). <b>Five characteristics:</b> trend · seasonal · cyclical (longer, e.g. business cycle) · <b>random</b> (unexplained noise) · <b>irregular</b> (one-time, explainable, e.g. a strike: remove before modelling).</li>
+  </ul></div>
+  <div class="table-scroll"><table><thead><tr><th>Level</th><th>Horizon</th><th>Who / unit</th><th>Decisions</th></tr></thead><tbody>
+    <tr><td><b>Strategic</b></td><td>1–5+ years</td><td>Top management; total sales $; annual, family, region</td><td>Capacity, network design, new markets</td></tr>
+    <tr><td><b>Tactical</b></td><td>3–18 months</td><td>Middle management; aggregate volume; monthly by family</td><td>S&amp;OP, workforce, supplier contracts, budgets</td></tr>
+    <tr><td><b>Operational</b></td><td>Days–weeks</td><td>Individual units; daily/weekly SKU × location</td><td>Replenishment, scheduling, store orders, staffing</td></tr>
+  </tbody></table></div>
+  <p class="prose muted">Rule: the decision sets the horizon, the level of detail and how often the forecast is updated. Fresh bread at a grocer = operational.</p>
+  <div class="flow"><span>Decide what to forecast</span><i>→</i><span>Collect &amp; analyze data</span><i>→</i><span>Explore patterns</span><i>→</i><span>Select the method</span><i>→</i><span>Generate &amp; validate</span><i>→</i><span>Monitor accuracy</span></div>
+  <p class="prose"><b>Six elements of the forecast process:</b> objectives · nature of product &amp; market · determinants of demand · analysis of factors (trend, cyclical, seasonal, random) · choice of method · testing accuracy.</p>
+  <div class="table-scroll"><table><thead><tr><th></th><th>Qualitative</th><th>Quantitative</th></tr></thead><tbody>
+    <tr><td>Based on</td><td>Judgment; information that can't be measured; little history</td><td>Historical data; best for short-term</td></tr>
+    <tr><td>Methods</td><td><b>Delphi</b> (anonymous expert rounds → consensus, avoids groupthink) · market research/surveys · executive opinion &amp; sales force · end-use method</td><td>Time series · moving averages · exponential smoothing · index numbers · regression · econometric models · input-output analysis</td></tr>
+    <tr><td>Strengths</td><td>Responsive to latest changes; uses “inside”/soft info; handles one-off events; sense of ownership</td><td>Many variables; objective; consistent; large data</td></tr>
+    <tr><td>Weaknesses</td><td>Few variables; short-term memory; biased (optimism, politics)</td><td>Only as good as data &amp; model; slow to react; costly to model soft info; needs technical skill</td></tr>
+  </tbody></table></div>
+  <p class="prose muted">Practice combines them: a statistical baseline adjusted by judgment, with each adjustment's value measured (forecast value added).</p></section>
+  <section><h3>Supply chain data &amp; quality</h3>
+  <div class="flow"><span>Data: 12,480 order lines</span><i>→</i><span>Information: OTIF West 89% vs 95%</span><i>→</i><span>Insight: late orders cluster on one carrier</span><i>→</i><span>Decision: shift volume</span><i>→</i><span>Business value</span></div>
+  <div class="prose"><ul>
+    <li><b>By structure:</b> <b>structured</b> (rows &amp; columns: ERP transactions) · <b>semi-structured</b> (tagged, flexible: IoT JSON, EDI, XML ASNs) · <b>unstructured</b> (emails, contracts, social posts, photos). Structured = easiest; unstructured = richer, harder.</li>
+    <li><b>Other dimensions:</b> internal vs external · historical vs real-time · <b>batch vs streaming</b> · master vs transactional · aggregated vs detailed. Internal sources: ERP, WMS, TMS, MES. External: market data (IBISWorld, Mergent), weather, economic indicators, partner data (portals, EDI, POS).</li>
+  </ul></div>
+  <div class="table-scroll"><table><thead><tr><th>Quality dimension</th><th>Question</th><th>Example</th></tr></thead><tbody>
+    <tr><td><b>Accuracy</b></td><td>Does it match reality?</td><td>WMS shows 40, shelf holds 31 (phantom inventory)</td></tr>
+    <tr><td><b>Completeness</b></td><td>Is anything missing?</td><td>12% of new SKUs have no weight/dimensions</td></tr>
+    <tr><td><b>Consistency</b></td><td>Do systems agree?</td><td>ERP stores cases, WMS stores eaches (UoM)</td></tr>
+    <tr><td><b>Timeliness</b></td><td>Is it current?</td><td>POS a week late; lead times last set in 2021</td></tr>
+    <tr><td><b>Validity</b></td><td>Does it follow the rules?</td><td>Ship date earlier than order date</td></tr>
+    <tr><td><b>Uniqueness</b></td><td>One record per real thing?</td><td>One supplier, three vendor IDs</td></tr>
+  </tbody></table></div>
+  <div class="prose"><ul>
+    <li><b>Invalid vs inaccurate:</b> invalid breaks a rule or format (negative lead time); inaccurate follows the rules but doesn't match reality (10 days when it's really 20).</li>
+    <li><b>Issues → impact:</b> duplicates (hidden spend) · UoM mismatch (orders off ×12 or ×24) · missing attributes (wrong freight/slotting) · phantom inventory (no reorder → stockout) · stale parameters (safety stock too low).</li>
+    <li><b>1-10-100 rule</b> (Labovitz &amp; Chang, 1992, a rule of thumb): $1 to prevent an error at entry, $10 to fix it later, $100 if it reaches the customer. Validate at capture.</li>
+  </ul></div></section>
+  <section><h3>Master data management &amp; governance</h3>
+  <div class="prose"><ul>
+    <li><b>MDM:</b> creating, maintaining and governing critical shared data so it is accurate, consistent, complete, standardized and accessible across departments and systems. Principle: <b>right information, right entities, right people/systems, right time</b>. Goal: one trusted <b>“golden record”</b> per item, vendor, customer, owned by a named data steward.</li>
+    <li><b>Domains:</b> product/item (SKU, GTIN, UoM, case pack, weight &amp; dimensions, shelf life) · customer (ship-to/bill-to, delivery windows, credit) · supplier/vendor (vendor ID, lead time, <b>MOQ</b>, payment terms) · location (<b>GLN</b>, address, capacity) · asset &amp; carrier. Master data is created once and reused in every transaction, so <b>one error repeats thousands of times</b>.</li>
+    <li><b>Without MDM:</b> duplicate suppliers, inconsistent descriptions, wrong inventory, different UoMs, bad addresses, procurement delays, poor forecasts, inaccurate analytics. Even a fully integrated ERP gives wrong results with bad master data.</li>
+    <li><b>Governance</b> = policies, standards, responsibilities and controls: who may create a supplier, who approves changes, who fixes errors. Elements: ownership, stewardship, standards, access controls, quality rules, security, auditing.</li>
+  </ul></div>
+  <div class="table-scroll"><table><thead><tr><th>Role</th><th>Who / does what</th></tr></thead><tbody>
+    <tr><td><b>Data owner</b></td><td>Senior business leader accountable for a domain (VP Procurement owns supplier data); approves definitions &amp; targets</td></tr>
+    <tr><td><b>Data steward</b></td><td>Hands-on: defines rules, monitors quality, fixes issues day to day</td></tr>
+    <tr><td><b>Data custodian</b></td><td>IT: storage, security, backups, access</td></tr>
+    <tr><td><b>Data consumer</b></td><td>Planners &amp; analysts who use the data and report problems</td></tr>
+  </tbody></table></div>
+  <div class="flow"><span>Capture</span><i>→</i><span>Store</span><i>→</i><span>Integrate (ETL/ELT, APIs)</span><i>→</i><span>Cleanse</span><i>→</i><span>Analyze &amp; share</span><i>→</i><span>Archive / retire</span></div>
+  <div class="prose"><ul>
+    <li><b>ETL:</b> <b>Extract</b> from ERP/WMS/TMS/IoT → <b>Transform</b> (clean, map keys, convert units, join: the critical step) → <b>Load</b> into a central store. <b>ELT</b> loads raw first, transforms in the platform. Power Query = small-scale ETL.</li>
+    <li><b>Data warehouse</b> = structured, cleaned, modelled; the source of trusted KPIs · <b>Data lake</b> = raw data of any type, cheap at scale; exploration &amp; IoT · <b>Lakehouse</b> = lake storage with warehouse-style management.</li>
+    <li><b>AI in SC decisions:</b> ML forecasts (price, promos, weather) · AI copilots (plain-language questions) · computer vision (count inventory, check damage) · risk sensing · decision automation · <b>human oversight</b> still decides whether AI helps or harms.</li>
+  </ul></div></section>
+  <section><h3>Supply chain analytics &amp; the four types</h3>
+  <p class="prose"><b>SC analytics</b> = systematic use of data, statistics, quantitative models and technology to turn SC data into actionable insight (efficiency, cost, risk, service, competitive advantage).</p>
+  <div class="table-scroll"><table><thead><tr><th>Type</th><th>Question</th><th>Techniques</th><th>Tools</th><th>Example</th></tr></thead><tbody>
+    <tr><td><b>Descriptive</b></td><td>What happened?</td><td>Statistics, KPIs, dashboards</td><td>Excel, Power BI, Tableau</td><td>Sales fell 15% last quarter</td></tr>
+    <tr><td><b>Diagnostic</b></td><td>Why did it happen?</td><td>Drill-down, Pareto, root cause</td><td>Pivot tables, BI drill-through</td><td>Stockouts and late replenishment</td></tr>
+    <tr><td><b>Predictive</b></td><td>What is likely?</td><td>Moving averages, smoothing, regression, ML</td><td>FORECAST.ETS, Python, R</td><td>Demand +20% next holiday</td></tr>
+    <tr><td><b>Prescriptive</b></td><td>What should we do?</td><td>Linear programming, simulation</td><td>Excel Solver</td><td>Add stock at two DCs, reallocate transport</td></tr>
+  </tbody></table></div>
+  <div class="prose"><ul>
+    <li>The four types are <b>complementary</b>. Select by the question: start with the decision, then the simplest technique that answers it. Christmas example: descriptive (trend) → diagnostic (why year-end rises) → predictive (next December ≈ 1,900) → prescriptive (how much to buy given stock, lead time, safety stock, storage).</li>
+    <li><b>Enabling tech:</b> AI, ML, IoT, big data, cloud, RFID, blockchain, digital twins, BI. Pharma cold chain: IoT sensors → cloud → big data → ML predicts excursions → AI recommends → BI dashboards.</li>
+    <li><b>Why now:</b> data explosion, volatility, customer expectations, cheaper tools. <b>Challenges → fixes:</b> poor data quality → governance · silos → integrate ERP/WMS/TMS/CRM · cost → scalable cloud · skills → training · cyber → controls · resistance → change management · legacy → integration platforms. <b>More data ≠ better decisions.</b></li>
+    <li><b>Traditional vs analytics-driven:</b> historical reports → real-time; reactive → proactive; experience → evidence; periodic reviews → continuous monitoring; manual → statistical/AI forecasting.</li>
+    <li><b>Examples:</b> DHL <b>Resilience360</b> (risk dashboard) · <b>Nestlé</b> unified data platform (same KPIs in every market) · <b>Canadian Tire</b> Power BI · <b>Costco</b> inventory turnover ≈ <b>12×</b> (≈30 days). <b>Data failures:</b> Target Canada (item master data) · <b>Knight Capital 2012</b> (faulty deployment, ≈US$440M lost in under an hour). Lessons: data quality is a <b>go-live criterion</b>; at machine speed controls must be automatic.</li>
+  </ul></div></section>
+  <section><h3>Descriptive statistics</h3>
+  <div class="table-scroll"><table><thead><tr><th>Family</th><th>Measures</th><th>Excel</th></tr></thead><tbody>
+    <tr><td>Central tendency</td><td>Mean · <b>median</b> (robust to outliers; better for skewed SC data) · mode</td><td>AVERAGE, MEDIAN, MODE.SNGL</td></tr>
+    <tr><td>Dispersion</td><td>Range, IQR · <b>standard deviation</b> (drives safety stock) · <b>CV = σ ÷ mean</b> (compare SKUs; &lt;0.5 stable, &gt;1 erratic)</td><td>STDEV.S, VAR.S, QUARTILE.INC</td></tr>
+    <tr><td>Shape &amp; position</td><td>Skewness · <b>percentiles</b> (95th-percentile transit time for promises) · outliers</td><td>SKEW, PERCENTILE.INC</td></tr>
+  </tbody></table></div>
+  <p class="prose"><b>Worked example (SKU A101, 12 weeks):</b> mean 143.2, median 139, σ 24.2, <b>CV 0.17</b> (stable), IQR 131–146.25. Upper fence 146.25 + 1.5 × 15.25 = 169.1, so week 10's 210 is an outlier; without it the mean is 137.1. Find the cause first (promotion, data error or one-off order). <b>Trend</b> (≈ +8% YoY) · <b>seasonality</b> · moving average smooths noise · <b>year-over-year</b> removes seasonality · <b>cohort analysis</b>: groups sharing a start point tracked over time (retention, supplier onboarding, launches).</p></section>
+  <section><h3>KPIs, benchmarking &amp; the balanced scorecard</h3>
+  <div class="table-scroll"><table><thead><tr><th>KPI</th><th>Formula</th></tr></thead><tbody>
+    <tr><td><b>OTIF</b></td><td>Orders on time AND complete ÷ total orders</td></tr>
+    <tr><td><b>Perfect order rate</b></td><td>On time, complete, undamaged, correct docs ÷ total (strictest)</td></tr>
+    <tr><td><b>Fill rate</b></td><td>Units shipped from stock ÷ units ordered (unit &lt; line &lt; order fill rate in strictness)</td></tr>
+    <tr><td><b>Inventory turnover</b></td><td>COGS ÷ average inventory value</td></tr>
+    <tr><td><b>Days of supply</b></td><td>Average inventory ÷ average daily usage ≈ 365 ÷ turns</td></tr>
+    <tr><td><b>Order cycle time</b></td><td>Delivery date − order date (average)</td></tr>
+    <tr><td><b>Cash-to-cash</b></td><td>Days inventory + days receivables − days payables</td></tr>
+    <tr><td><b>Gross margin</b></td><td>(Revenue − COGS) ÷ revenue: ($50M − $32M) ÷ $50M = 36%</td></tr>
+    <tr><td><b>SC cost % of revenue</b></td><td>Total SC cost ÷ revenue: $4.5M ÷ $50M = 9%</td></tr>
+  </tbody></table></div>
+  <div class="prose"><ul>
+    <li><b>10-order example:</b> on time 80%, in full 70%, but <b>OTIF only 50%</b>; unit fill rate 795 ÷ 830 = <b>95.8%</b>; order cycle time 47 ÷ 10 = <b>4.7 days</b>. Fill rate counts units; OTIF counts orders that are both on time and complete.</li>
+    <li><b>Perfect order, 100 orders:</b> 93% × 95% × 96% × 99% ≈ 84% by multiplying, but <b>counting directly gives 83%</b> (multiplying assumes independent failures). Biggest failure: late deliveries (7 of 17), fix first (Pareto).</li>
+    <li><b>Decision triangle / KPI cascade:</b> strategic (years: cash-to-cash, SC cost %, ROA) → tactical (months: turnover, forecast accuracy, OTIF, supplier on-time) → operational (days: pick accuracy, dock-to-stock, truck utilization). Every operational metric should link upward (<b>line of sight</b>).</li>
+    <li><b>KPIs by SCOR:</b> Plan (forecast accuracy) · Source (supplier on-time) · Make (schedule adherence, yield, OEE) · Deliver (OTIF, fill rate, cycle time) · Return (return rate) · Enable (data accuracy, cost to serve). Define formula, source, owner and target <b>before</b> publishing a KPI.</li>
+    <li><b>Benchmarking:</b> APQC Open Standards, Gartner, SCOR DS. Steps: select KPIs → peer group → align definitions → measure gap to median &amp; best-in-class → prioritize the biggest, most valuable gaps.</li>
+  </ul></div>
+  <div class="table-scroll"><table><thead><tr><th>Balanced scorecard perspective</th><th>Key question</th><th>Example KPIs</th></tr></thead><tbody>
+    <tr><td><b>Financial</b></td><td>How does the SC contribute financially?</td><td>SC cost, carrying cost, ROSA, cash-to-cash, cost per order</td></tr>
+    <tr><td><b>Customer</b></td><td>How do customers experience our SC?</td><td>OTIF, perfect order, satisfaction, availability, complaints</td></tr>
+    <tr><td><b>Internal process</b></td><td>Which processes must we excel at?</td><td>Cycle time, lead time, turnover, forecast accuracy, <b>pick accuracy</b>, recovery time</td></tr>
+    <tr><td><b>Learning &amp; growth</b></td><td>Are we building future capability?</td><td>Training hours, tech adoption, analytics skills, <b>data quality</b>, engagement</td></tr>
+  </tbody></table></div>
+  <div class="prose"><ul>
+    <li><b>Kaplan &amp; Norton (HBR, 1992):</b> financial results are <b>lagging</b>; they show what happened, not why. Read bottom-up: learning &amp; growth → internal process → customer → financial. Lower perspectives are <b>leading indicators</b>.</li>
+    <li>vs traditional measurement: balances cost with service, long-term, cross-functional, non-financial, proactive, end-to-end (cheapest supplier example). Build: 3–4 KPIs per perspective, a target and owner each, about 12–16 measures on one page. Limits: choosing KPIs, data visibility, conflicting objectives, resistance, metric fixation, setting targets and causality.</li>
+  </ul></div></section>
+  <section><h3>Order performance, service &amp; profitability</h3>
+  <div class="prose"><ul>
+    <li><b>Perfect order</b> = on time + complete + damage-free + correct documents; one failure makes it imperfect.</li>
+    <li><b>Order cycle time</b> stages: entry → processing → pick &amp; pack → shipping → delivery; fix the slowest stage. Fill rate by <b>units</b> (95.8%), <b>lines</b> (stricter), <b>orders</b> (strictest, 70%).</li>
+    <li><b>Cycle service level</b> = probability of not stocking out during a replenishment cycle (sets safety stock). <b>SLAs</b> formalize targets with penalties. Cost rises steeply near 100%, so <b>segment</b>: e.g. 98% for A customers, 90% for C items.</li>
+    <li><b>Customer profitability matrix</b> (Shapiro et al., 1987): <b>passive</b> (high price, low cost to serve: protect) · <b>carriage trade</b> (high price, high cost) · <b>bargain basement</b> (low price, low cost) · <b>aggressive</b> (low price, high cost: renegotiate). Pareto: top 3 customers = 74% of profit; some lose money.</li>
+    <li><b>Pivot table:</b> tier × channel → worst cell Tier C × Wholesale (68%), then drill into failure types.</li>
+  </ul></div></section>
+  <section><h3>Visualization &amp; dashboards</h3>
+  <div class="prose"><ul>
+    <li><b>Chart choice:</b> bar = compare categories · line = trend over time · scatter = relationship · <b>heatmap</b> = grid patterns (fill rate by DC × week) · waterfall = build-up (revenue to margin).</li>
+    <li><b>Mistakes:</b> 3D/decoration · pies with many slices · truncated bar axes (start at zero) · rainbow colours · too many KPIs (keep 5–7) · no context (show target, prior period, benchmark).</li>
+    <li><b>Design:</b> audience &amp; decision · 5–7 headline KPIs then detail · drill-down · context on every KPI · highlight exceptions only · state source and refresh frequency.</li>
+    <li><b>Tools:</b> Excel (pivot tables, slicers, <b>Power Query</b>, conditional-format traffic lights; Ctrl+T first) · <b>Power BI</b> (get data → Power Query → model → <b>DAX</b> measures → visualize &amp; share) · <b>Tableau</b> (Public is free but data becomes public). The tool matters less than clean data, agreed KPI definitions and a clear question.</li>
+    <li><b>Solver transportation lab:</b> 4 DCs × 6 regions = 24 decision variables; minimize SUMPRODUCT(cost, shipments); row sums ≤ capacity, column sums = demand, ≥ 0; Simplex LP. Capacity 8,000 vs demand 7,700. Calgary closes → capacity 6,500 &lt; 7,700 = <b>infeasible</b>. <b>Shadow price</b> = how much cost falls per extra unit of a constraint (0 = spare capacity).</li>
+  </ul></div></section>
+  <section><h3>Also on Week 11's roadmap (not on the uploaded slides)</h3>
+  <p class="prose muted">The learning objectives name these, but their slides weren't in the deck. Standard textbook definitions, so check against your own class notes:</p>
+  <div class="prose"><ul>
+    <li><b>Regression:</b> simple <b>y = a + bx</b> (demand explained by one driver, e.g. price or advertising); <b>multiple regression</b> uses several drivers. Causal (associative) model; R² shows how much variation is explained.</li>
+    <li><b>Seasonal index</b> = average for a season ÷ overall average (1.20 = 20% above average). Deseasonalize by dividing by the index, forecast, then multiply back. Holt-Winters adds level, trend and seasonality.</li>
+    <li><b>Error measures:</b> <b>MAD</b> (= MAE) average |error| · <b>RMSE</b> · <b>MAPE</b> · <b>WAPE</b> = Σ|error| ÷ Σactual (use when sales are low) · <b>bias</b> = average error · <b>tracking signal</b> = Σ(error) ÷ MAD; outside about ±4 means the forecast is biased and needs review.</li>
+    <li><b>ABC analysis:</b> rank items by annual value; A ≈ 20% of items, ≈ 80% of value (tight control), B middle, C many low-value items (simple control).</li>
+  </ul></div></section>
+  <div class="callout"><span class="label">Most likely on the exam</span>Forecasting vs demand management vs planning; demand planning steps and “One Plan”; levels of forecasts; forecasting principles; five time-series characteristics (random vs irregular); independent vs dependent demand; qualitative (Delphi) vs quantitative strengths and weaknesses; data by structure; six data quality dimensions and matching issues; 1-10-100 rule; MDM, golden record and the four data roles; ETL and warehouse vs lake vs lakehouse; four types of analytics with examples; mean vs median, CV; OTIF vs fill rate (50% vs 95.8%); perfect order counted vs multiplied; KPI formulas; balanced scorecard perspectives (pick accuracy = internal process) and lagging vs leading; customer profitability matrix; chart choice (heatmap) and dashboard mistakes; Target Canada and Knight Capital lessons.</div>
+</article>
+
+<article class="note" data-note="t10" hidden>
+  <header><span class="label">Week 12 · Topic 10 · Nov 23 &amp; 25 · slides “Module 10” · final exam</span><h2>Advanced Supply Chain Analytics</h2>
+  <p class="prose">Moving up the <b>analytics ladder</b> to decision support: <b>predict</b> what will happen (forecasting), decide <b>what to do</b> (optimization with linear programming), and explore <b>what could happen</b> (scenario analysis), with AI supporting each step and a <b>human in the loop</b>.</p></header>
+  <section><h3>Decision support</h3>
+  <div class="flow"><span>Descriptive: what happened?</span><i>→</i><span>Diagnostic: why?</span><i>→</i><span>Predictive: what will happen?</span><i>→</i><span>Prescriptive: what should we do?</span></div>
+  <div class="prose"><ul>
+    <li>Plus <b>scenario analysis</b>: “what <i>could</i> happen, and are we ready?” <b>Forecasting</b> estimates the most likely future; <b>scenario analysis</b> explores several plausible futures and prepares responses.</li>
+    <li>Each rung builds on the one below: a great optimization model fed a poor forecast or bad master data still gives poor decisions.</li>
+  </ul></div>
+  <div class="flow"><span>Data</span><i>→</i><span>Predict (forecast + uncertainty)</span><i>→</i><span>Optimize (best plan under constraints)</span><i>→</i><span>Stress-test (what-if)</span><i>→</i><span>Decide (managers)</span></div>
+  <p class="prose"><b>Human in the loop:</b> models and AI recommend; managers decide. Judgment covers what the model leaves out: relationships, strategy, ethics, data errors.</p></section>
+  <section><h3>Forecasting methods</h3>
+  <div class="prose"><ul>
+    <li><b>Why forecast:</b> reduce uncertainty (a number with a known error range) · drive S&amp;OP · set inventory (safety stock is sized from <b>forecast error</b>) · plan capacity. “Forecasts are always wrong; aim to be less wrong than competitors and know by how much.”</li>
+    <li><b>Time series components:</b> trend · seasonality (fixed period) · cyclical (longer, irregular swings) · irregular (random noise no model can predict).</li>
+  </ul></div>
+  <div class="table-scroll"><table><thead><tr><th>Method</th><th>Formula idea</th><th>Best for</th></tr></thead><tbody>
+    <tr><td><b>Simple moving average (SMA)</b></td><td>Average of the last n periods; larger n = smoother but slower</td><td>Stable demand, no trend</td></tr>
+    <tr><td><b>Weighted moving average (WMA)</b></td><td>Recent periods weigh more; weights sum to 1</td><td>Stable demand that shifts occasionally</td></tr>
+    <tr><td><b>Exponential smoothing (SES)</b></td><td><b>F(t+1) = F(t) + α × (A(t) − F(t))</b>, α between 0 and 1 (higher = more responsive)</td><td>Stable demand; easy to update</td></tr>
+    <tr><td><b>Holt-Winters</b> (triple)</td><td>Smooths level, trend &amp; seasonal indices; additive (fixed swings) or <b>multiplicative</b> (swings grow with volume, retail); needs ≥ 2 full seasons</td><td>Trend + seasonality</td></tr>
+  </tbody></table></div>
+  <p class="prose"><b>Worked example</b> (weeks 1–8: 200, 215, 190, 225, 210, 240, 230, 250; forecast week 9): <b>SMA(3)</b> = (240 + 230 + 250) ÷ 3 = <b>240</b> · <b>WMA</b> (0.5, 0.3, 0.2) = 125 + 69 + 48 = <b>242</b> · <b>SES</b> (α = 0.3, F8 = 221.5) = 221.5 + 0.3 × (250 − 221.5) = <b>230</b>. Demand trends up, so all three lag; low-α smoothing lags most, which is why trend-aware Holt / Holt-Winters exist. Excel: AVERAGE, SUMPRODUCT, Data Analysis ToolPak, <b>FORECAST.ETS</b> / Forecast Sheet.</p>
+  <div class="prose"><ul>
+    <li><b>AI-assisted tools:</b> <b>Forecast Pro</b> (automatic method selection) · <b>Amazon Forecast</b> (AWS ML service, closed to new customers in 2024; SageMaker Canvas instead) · <b>SAP IBP</b> (S&amp;OP and demand sensing) · <b>ChatGPT / Copilot</b> (upload data, ask for a forecast, then verify: AI is a fast analyst, not an infallible one).</li>
+  </ul></div></section>
+  <section><h3>Forecast accuracy</h3>
+  <div class="table-scroll"><table><thead><tr><th>Metric</th><th>Formula (error e = actual − forecast)</th><th>Meaning</th></tr></thead><tbody>
+    <tr><td><b>MAE</b> (= MAD)</td><td>Average of |e|</td><td>Typical error size in units</td></tr>
+    <tr><td><b>RMSE</b></td><td>√(average of e²)</td><td>Penalizes large errors more</td></tr>
+    <tr><td><b>MAPE</b></td><td>Average of |e| ÷ actual × 100</td><td>Error as %; misleading near zero (use WAPE or MAE)</td></tr>
+    <tr><td><b>Bias</b></td><td>Average of e (or Σe)</td><td><b>Positive = under-forecasting; negative = over-forecasting</b></td></tr>
+  </tbody></table></div>
+  <p class="prose"><b>Worked example:</b> actuals 100, 120, 110, 130, 125, 140; forecasts 110, 115, 120, 120, 130, 128 → errors −10, +5, −10, +10, −5, +12. <b>MAE</b> = 52 ÷ 6 = <b>8.7</b> · <b>RMSE</b> = √82.3 = <b>9.1</b> · <b>MAPE</b> = <b>7.3%</b> · <b>bias</b> = +2 ÷ 6 = <b>+0.3</b> (almost unbiased). Always look at both accuracy and bias.</p>
+  <button class="btn lablink" data-goto="labs" data-lab="forecast">Open the forecast &amp; accuracy calculator →</button></section>
+  <section><h3>Demand management &amp; planning (recap)</h3>
+  <div class="prose"><ul>
+    <li>Same core as Week 11: demand management shapes and balances demand; demand planning produces the One Plan; seven steps from gather data to continuous improvement; independent vs dependent demand; three forecast levels.</li>
+    <li><b>Demand planning process:</b> <b>statistical baseline</b> (time series, ML) → <b>market intelligence</b> (promotions, new customers, competitors, pricing) → <b>consensus forecast</b> agreed in S&amp;OP.</li>
+    <li><b>Forecast value added (FVA):</b> compare baseline accuracy with the adjusted forecast. If adjustments make it worse, they're bias, not intelligence.</li>
+    <li><b>Walmart:</b> forecasts from a huge transaction history (the course cites 700 terabytes) plus weather, events and promotions, for millions of item-store combinations. Scale makes automated, AI-assisted forecasting essential: models make the baseline, planners manage exceptions (M5 competition used Walmart data).</li>
+  </ul></div></section>
+  <section><h3>Prescriptive analytics &amp; linear programming</h3>
+  <p class="prose"><b>Prescriptive analytics</b> recommends the optimal decision, not just a prediction. Predictive: “demand will be about 4,800.” Prescriptive: “make 2,480 in-house, buy 520, ship from Toronto &amp; Montreal: total cost is minimized.” Main tool: <b>linear programming (LP)</b> with Excel Solver, stress-tested with sensitivity analysis.</p>
+  <div class="table-scroll"><table><thead><tr><th>LP part</th><th>What it is</th><th>Example</th></tr></thead><tbody>
+    <tr><td><b>Decision variables</b></td><td>What we control</td><td>Units to make, buy or ship (X from DC i to region j)</td></tr>
+    <tr><td><b>Objective function</b></td><td>What we optimize, a linear formula</td><td>Minimize total cost or maximize profit</td></tr>
+    <tr><td><b>Constraints</b></td><td>The limits</td><td>Capacity, demand, budget, quality, non-negativity</td></tr>
+  </tbody></table></div>
+  <div class="prose"><ul>
+    <li><b>Assumptions:</b> <b>linearity</b> (constant cost per unit; no volume discounts unless modelled) · <b>divisibility</b> (fractional answers unless integer) · <b>certainty</b> (data known), which is rarely true, so <b>sensitivity analysis</b> is essential.</li>
+    <li><b>Applications:</b> make-vs-buy (sourcing) · product mix (capacity allocation) · transportation model (network: the transportation lab is “the most important analytics session”).</li>
+    <li><b>Shadow price:</b> $28 per picking hour = one more hour adds $28 of contribution, so paying up to $28/hour for extra capacity is worthwhile (within the allowed range). A shadow price of 0 = spare capacity.</li>
+    <li><b>Fuel +20% on every route</b> doesn't change the optimal shipping plan: relative costs stay the same; only total cost rises.</li>
+  </ul></div></section>
+  <section><h3>Also on Week 12's roadmap (not on the uploaded slides)</h3>
+  <p class="prose muted">Parts 4–6 (scenario analysis, lean analytics, bringing it together) are listed in the deck but their slides weren't included. Standard definitions, so check against your own class notes:</p>
+  <div class="prose"><ul>
+    <li><b>Scenario / what-if analysis:</b> change inputs (demand, costs, a DC closing) and compare outcomes. Tools: Excel Data Tables, Scenario Manager, Goal Seek. <b>Monte Carlo simulation</b> runs thousands of random trials from input distributions to show the range and probability of outcomes. <b>GenAI scenarios</b>: AI drafts plausible disruption scenarios to test.</li>
+    <li><b>Lean analytics, the eight wastes (DOWNTIME):</b> <b>D</b>efects · <b>O</b>verproduction · <b>W</b>aiting · <b>N</b>on-utilized talent · <b>T</b>ransportation · <b>I</b>nventory · <b>M</b>otion · <b>E</b>xtra processing.</li>
+    <li><b>Value stream mapping:</b> map every step and the time between steps; the biggest improvement opportunities are usually in the <b>waiting time between steps</b>, not the value-added work. Lean metrics: lead time, value-added ratio (value-added time ÷ total lead time), cycle time, first-pass yield.</li>
+  </ul></div></section>
+  <div class="callout"><span class="label">Most likely on the exam</span>Analytics ladder and where scenario analysis fits; forecasting vs scenario analysis; human in the loop; SMA, WMA and SES formulas and the week-9 worked numbers (240, 242, 230); α meaning; Holt-Winters additive vs multiplicative; MAE, RMSE, MAPE, bias (sign meaning) and the 8.7 / 9.1 / 7.3% / +0.3 example; why MAPE fails near zero; baseline → market intelligence → consensus; FVA; Walmart; prescriptive vs predictive; LP's three parts and assumptions; shadow price; why a uniform fuel increase doesn't change the plan; eight wastes; value stream waiting time.</div>
 </article>
 
 <article class="note" data-note="pending" hidden>
@@ -1916,8 +2311,8 @@ const TOPICS = [
   { id: "t7", wk: 7, code: "Week 7", title: "Automation, Smart Manufacturing & Digital Twins", when: "Oct 19 & 21", status: "uploaded", quiz: 3, also: 2 },
   { id: "t8", wk: 8, code: "Week 8", title: "Blockchain, IoT & Smart Logistics", when: "Oct 26", status: "partial", quiz: 3 },
   { id: "tech", wk: 8, code: "Reading", title: "Reading: Technologies in SCM & Logistics", when: "Pagano & Liotine, Ch. 2", status: "uploaded", quiz: 3 },
-  { id: "t9", wk: 11, code: "Week 11", title: "SC Data Management & Descriptive Analytics", when: "Nov 16 & 18", status: "upcoming", quiz: 3 },
-  { id: "t10", wk: 12, code: "Week 12", title: "Advanced Supply Chain Analytics", when: "Nov 23 & 25", status: "upcoming", quiz: 0 }
+  { id: "t9", wk: 11, code: "Week 11", title: "SC Data Management & Descriptive / Predictive Analytics", when: "Nov 16 & 18", status: "uploaded", quiz: 3 },
+  { id: "t10", wk: 12, code: "Week 12", title: "Advanced Supply Chain Analytics", when: "Nov 23 & 25", status: "uploaded", quiz: 0 }
 ];
 const WEEK_INFO = {
   1: { dates: "Sept 2–11", note: "Quiz 1", slides: "slides labelled “Week 1” and “Week 2”" },
@@ -1928,8 +2323,8 @@ const WEEK_INFO = {
   6: { dates: "Oct 12–14", note: "Quiz 2 · Quiz 1 written Oct 14", slides: "no slide deck this week" },
   7: { dates: "Oct 19–21", note: "Quiz 3 · also on the Quiz 2 mock", slides: "slides labelled “Week 7”" },
   8: { dates: "Oct 26–28", note: "Quiz 3 · Quiz 2 written Oct 28", slides: "guest-lecture slides labelled “Week 8” + the Ch. 2 reading deck" },
-  11: { dates: "Nov 16–18", note: "Quiz 3", slides: "not taught yet" },
-  12: { dates: "Nov 23–25", note: "Final", slides: "not taught yet" }
+  11: { dates: "Nov 16–18", note: "Quiz 3 · final", slides: "slides labelled “Week 11”" },
+  12: { dates: "Nov 23–25", note: "Final", slides: "slides labelled “Module 10”" }
 };
 const WEEK_NUMS = [...new Set(TOPICS.map(t => t.wk))];
 function weekTopics(n) { return TOPICS.filter(t => t.wk === n); }
@@ -1952,7 +2347,7 @@ const EVENTS = [
   { date: "2026-11-09", end: "2026-11-13", title: "Reading week, campus closed", kind: "closed" },
   { date: "2026-11-25", title: "In-class Quiz 3", scope: "Weeks 7, 8 & 11: Automation & Digital Twins, Blockchain & IoT, Data & Analytics", weight: "10%", kind: "quiz", time: "11:00", quizSet: "q3" },
   { date: "2026-12-07", title: "Last class", kind: "class" },
-  { date: "2026-12-07", end: "2026-12-18", title: "Final exam period", scope: "Your exact date, time and room are in myStudentSystem", weight: "30%", kind: "exam" }
+  { date: "2026-12-07", end: "2026-12-18", title: "Final exam period", scope: "Open book. Your exact date, time and room are in myStudentSystem. The study guide covers every topic, Weeks 1–12.", weight: "30%", kind: "exam", quizSet: "fin" }
 ];
 
 const WEEKS = [
@@ -2102,7 +2497,43 @@ const TF = [
 ["tech","Commercial drone use in the U.S. is unregulated.",false,"It's strictly regulated by the Federal Aviation Administration."],
 ["tech","With sensors and telematics, collecting as much data as possible is always better.",false,"Too much data is a real problem. Decide data granularity up front based on storage and analytic capability."],
 ["tech","The study says technology impacts are often collective, coming from integrating several technologies.",true,"That's one of the four key takeaways."],
-["tech","Moving to an AS/RS usually requires redesigning the warehouse.",true,"It changes storage density, aisles and flows."]
+["tech","Moving to an AS/RS usually requires redesigning the warehouse.",true,"It changes storage density, aisles and flows."],
+["t9","Demand management is mainly about predicting demand as accurately as possible.",false,"Demand management is broader: it shapes and influences demand and balances it with supply. Predicting is forecasting."],
+["t9","Forecasts are generally more accurate for product groups than for individual items.",true,"Random errors partly cancel when aggregated (the aggregation effect)."],
+["t9","Forecasts are generally more accurate for longer horizons.",false,"Uncertainty grows with the horizon, so shorter horizons are more accurate."],
+["t9","Dependent demand for components should be calculated from the bill of materials rather than forecast.",true,"Only independent (finished-good) demand is forecast; MRP calculates component demand."],
+["t9","Irregular variation is unexplained random noise that no model can predict.",false,"That's random variation. Irregular variation is a one-time, explainable event (a strike) that should be removed before modelling."],
+["t9","The Delphi method gathers expert opinions anonymously over several rounds to reach consensus.",true,"Anonymity reduces groupthink and dominance by senior people."],
+["t9","Quantitative forecasting methods react quickly to sudden changes in the environment.",false,"They're slow to react to changing environments; qualitative methods are more responsive."],
+["t9","EDI messages and IoT readings in JSON are examples of semi-structured data.",true,"Tagged but flexible formats."],
+["t9","A ship date earlier than the order date is a validity problem.",true,"It breaks a business rule. Accuracy would be a value that follows the rules but doesn't match reality."],
+["t9","Phantom inventory triggers too many reorders.",false,"The system shows stock that isn't there, so no reorder is triggered, causing a stockout."],
+["t9","According to the 1-10-100 rule, fixing a data error after it reaches the customer is the cheapest option.",false,"It's the most expensive ($100); preventing it at entry costs about $1."],
+["t9","The data custodian is the senior business leader accountable for a data domain.",false,"That's the data owner. The custodian is IT, running storage, security and access."],
+["t9","Master data errors are repeated across thousands of transactions.",true,"Master data is created once and reused in every transaction."],
+["t9","A data lake stores cleaned, modelled data and is the best source of trusted KPIs.",false,"That's a data warehouse. A lake stores raw data of any type cheaply for exploration."],
+["t9","Diagnostic analytics answers the question “why did it happen?”",true,"Descriptive = what, diagnostic = why, predictive = what's likely, prescriptive = what should we do."],
+["t9","Prescriptive analytics typically uses optimization and simulation to recommend decisions.",true,"Linear programming with Excel Solver is the course's main tool."],
+["t9","The median is more affected by outliers than the mean.",false,"The median is robust to outliers; the mean is pulled by them."],
+["t9","A fill rate of 95.8% means about 96% of orders arrived on time and complete.",false,"Fill rate counts units shipped. In the example OTIF was only 50%."],
+["t9","Multiplying perfect-order component rates gives exactly the same answer as counting perfect orders.",false,"Multiplying assumes independent failures (≈84% vs 83% counted). Count when you have order data."],
+["t9","In the balanced scorecard, financial measures are leading indicators of future performance.",false,"Financial results are lagging; learning & growth and internal process measures lead."],
+["t9","Pick accuracy belongs to the internal process perspective of the balanced scorecard.",true,"It measures how well a warehouse process is executed."],
+["t9","Raising a service level from 95% to 99% costs about the same as raising it from 85% to 89%.",false,"Safety stock and cost rise steeply as service approaches 100%."],
+["t9","A heatmap is a good chart to show fill rate by DC × week.",true,"Heatmaps reveal patterns in a grid."],
+["t9","A good dashboard shows as many KPIs as possible on the first page.",false,"Keep 5–7 headline KPIs; clutter hides what matters."],
+["t9","More data automatically leads to better supply chain decisions.",false,"It takes reliable data, capabilities, skilled people and sound processes."],
+["t10","Scenario analysis estimates the single most likely future.",false,"That's forecasting. Scenario analysis explores several plausible futures."],
+["t10","In exponential smoothing, a higher α makes the forecast react faster to recent demand.",true,"α weights the latest error; higher α = more responsive, less smooth."],
+["t10","A positive bias (actual − forecast) means the company is over-forecasting.",false,"Positive bias means actuals exceed forecasts: under-forecasting."],
+["t10","MAPE can be misleading for products with very low or zero sales.",true,"Dividing by tiny actuals inflates the percentage (undefined at zero); use WAPE or MAE."],
+["t10","RMSE penalizes large errors more heavily than MAE.",true,"Squaring the errors weights big misses more."],
+["t10","Multiplicative Holt-Winters suits retail demand whose seasonal swings grow with sales volume.",true,"Additive keeps swings a fixed size."],
+["t10","Linear programming assumes all data are known with certainty, which is why sensitivity analysis matters.",true,"Certainty is rarely true in practice."],
+["t10","A 20% fuel increase on every route will change the optimal transportation plan.",false,"Relative costs are unchanged, so the plan stays the same; only total cost rises."],
+["t10","A shadow price of zero on a capacity constraint means that resource has spare capacity.",true,"Extra units of it wouldn't improve the objective."],
+["t10","If planners' manual adjustments reduce forecast accuracy, they are adding forecast value.",false,"Forecast value added would be negative: the adjustments are bias, not intelligence."],
+["t10","AI forecasting tools are accurate enough that their outputs don't need checking.",false,"AI is a fast analyst, not an infallible one; keep a human in the loop and verify."]
 ];
 
 /* ---------- multiple choice: [topic, stem, [correct, ...wrong], why, fromMock] ---------- */
@@ -2274,7 +2705,51 @@ const MC = [
 ["tech","SAP HANA's in-memory processing cut MRP runs from:",["Hours to seconds","Seconds to hours","Days to weeks","It made no difference"],"That speed makes scenario planning practical."],
 ["tech","What is a main hurdle for warehouse smart glasses?",["Battery life (about 8 hours light use, 2 hours with video)","They need a keyboard","They can't run apps","They're slower than paper"],"Also fit for prescription-lens wearers, security and costly custom apps."],
 ["tech","Why did TMS move to the cloud before WMS, according to the study?",["WMS has response-time limits","TMS has more users","WMS is a newer technology","Cloud is banned in warehouses"],"Warehouse execution needs fast responses."],
-["tech","Which technology is computer-controlled equipment that stores and retrieves loads from defined locations?",["AS/RS","Drones","3D printing","Social media"],"Carousels, vertical lift modules and fixed-aisle storage & retrieval are typical."]
+["tech","Which technology is computer-controlled equipment that stores and retrieves loads from defined locations?",["AS/RS","Drones","3D printing","Social media"],"Carousels, vertical lift modules and fixed-aisle storage & retrieval are typical."],
+["t9","Which activity influences demand through promotions, advertising and pricing?",["Demand management","Forecasting","Planning","Supply planning"],"Forecasting predicts; planning selects actions; demand management influences demand."],
+["t9","What does demand planning produce for the whole organization?",["A single consensus “One Plan” forecast","A separate forecast for each department","A daily store replenishment schedule","A supplier contract"],"It's presented in S&OP so every function works from one number."],
+["t9","Which is the first step of demand planning?",["Gather data","Create a baseline forecast","Approve & submit","Validate the forecast"],"Gather → clean → baseline → review → validate → approve → improve."],
+["t9","A grocery chain forecasts fresh bread by store each day. Which forecast level is this?",["Operational","Strategic","Tactical","Econometric"],"Operational = days–weeks, SKU × location."],
+["t9","S&OP volume forecasts by product family, 3–18 months ahead, are:",["Tactical forecasts","Strategic forecasts","Operational forecasts","Qualitative forecasts"],"Strategic = 1–5+ years in sales $; operational = SKU, days–weeks."],
+["t9","A one-time spike caused by a strike that can be explained is called:",["Irregular variation","Random variation","Cyclical pattern","Trend"],"Random variation is unexplained noise; irregular is explainable and one-time."],
+["t9","Which forecasting method reaches consensus through anonymous rounds of expert input?",["Delphi method","Exponential smoothing","Regression","Moving average"],"It reduces groupthink."],
+["t9","Which is a weakness of qualitative forecasting methods?",["Bias such as optimism and politics","Slow to react to change","Needs technical skill","Only as good as the data model"],"The other three are weaknesses of quantitative methods."],
+["t9","Supplier emails, contracts and photos of damaged goods are:",["Unstructured data","Structured data","Semi-structured data","Master data"],"No predefined format."],
+["t9","The same supplier is set up under three vendor IDs. Which data quality dimension fails?",["Uniqueness","Timeliness","Validity","Completeness"],"One record per real-world thing."],
+["t9","ERP stores cases while the WMS stores eaches. Which dimension fails?",["Consistency","Accuracy","Uniqueness","Timeliness"],"Systems don't agree, so orders can be off by ×12 or ×24."],
+["t9","Planned lead times last updated in 2021 are a problem of:",["Timeliness","Validity","Uniqueness","Completeness"],"Data can be accurate once but stale now; safety stock ends up too low."],
+["t9","Which role defines data rules, monitors quality and fixes issues day to day?",["Data steward","Data owner","Data custodian","Data consumer"],"Owner = accountable leader; custodian = IT; consumer = user."],
+["t9","What is the goal of master data management?",["One trusted golden record per item, vendor and customer","Storing all raw IoT data cheaply","Replacing ERP","Producing daily forecasts"],"Match and merge duplicates, then publish the trusted record everywhere."],
+["t9","In ETL, which step cleans errors, maps keys and converts units?",["Transform","Extract","Load","Archive"],"Transform is the critical step."],
+["t9","Where is raw data of any type stored cheaply for exploration and IoT?",["Data lake","Data warehouse","Item master","Pivot table"],"A warehouse holds structured, modelled data for trusted KPIs."],
+["t9","“Why did fill rate drop in the West?” is which type of analytics?",["Diagnostic","Descriptive","Predictive","Prescriptive"],"Diagnostic uses drill-down, Pareto and root-cause analysis."],
+["t9","“Which DC should serve which region?” is answered by:",["Prescriptive analytics (linear programming)","Descriptive dashboards","Diagnostic drill-down","Cohort analysis"],"Prescriptive = what should we do; Excel Solver."],
+["t9","SKU demand has mean 143.2 and standard deviation 24.2. The CV is about:",["0.17","5.9","24.2","1.17"],"CV = σ ÷ mean = 24.2 ÷ 143.2."],
+["t9","Delivery times are skewed by a few very late shipments. What should you report as “typical”?",["The median (or P95 for promises)","The mean","The mode only","The maximum"],"The median is robust to outliers."],
+["t9","Of 10 orders, 8 were on time and 7 were in full, but only 5 were both. OTIF is:",["50%","80%","70%","75%"],"OTIF needs both on time AND in full."],
+["t9","795 of 830 units were shipped. The unit fill rate is about:",["95.8%","50%","70%","104%"],"795 ÷ 830."],
+["t9","COGS is $32M and average inventory is $4M. Inventory turnover is:",["8×","0.125×","36×","128×"],"Turns = COGS ÷ average inventory; days of supply ≈ 365 ÷ 8 ≈ 46."],
+["t9","Revenue $50M, COGS $32M. Gross margin is:",["36%","64%","9%","18%"],"(50 − 32) ÷ 50."],
+["t9","Which balanced scorecard perspective contains data quality and analytics skills?",["Learning & growth","Financial","Customer","Internal process"],"It's the base of the cause-and-effect chain."],
+["t9","Why is a balanced scorecard “balanced”?",["It combines lagging financial results with leading drivers of future performance","It gives every KPI equal weight","It balances the budget","It uses only customer measures"],"Kaplan & Norton, 1992."],
+["t9","A customer pays a low price but demands a lot of service. In the profitability matrix it is:",["Aggressive","Passive","Carriage trade","Bargain basement"],"Renegotiate or reduce cost to serve."],
+["t9","Which chart best shows weekly shipments over time?",["Line chart","Pie chart","Waterfall","Scatter"],"Line = trend over time; scatter = relationship."],
+["t9","Which is a dashboard design mistake?",["Truncated bar axes that exaggerate gaps","Showing targets next to KPIs","Highlighting only exceptions","5–7 headline KPIs"],"Bars must start at zero."],
+["t9","What did the Knight Capital (2012) failure show?",["At machine speed, controls must be automatic","Master data errors cause empty shelves","Dashboards need more colours","Pivot tables are slow"],"About US$440M lost in under an hour from a faulty deployment."],
+["t10","Which question does scenario analysis add to the analytics ladder?",["What could happen, and are we ready?","What happened?","Why did it happen?","What is the single most likely future?"],"Forecasting gives the most likely future."],
+["t10","Demand for the last three weeks is 240, 230, 250. A 3-week SMA forecast is:",["240","250","242","230"],"(240 + 230 + 250) ÷ 3."],
+["t10","Weights 0.5, 0.3, 0.2 on the latest three weeks (250, 230, 240). WMA forecast:",["242","240","250","235"],"125 + 69 + 48."],
+["t10","SES with α = 0.3, last forecast 221.5, last actual 250. Next forecast:",["230.0","250.0","221.5","235.8"],"221.5 + 0.3 × (250 − 221.5) = 230.05."],
+["t10","Which method handles both trend and seasonality?",["Holt-Winters","Simple moving average","Simple exponential smoothing","Weighted moving average"],"It updates level, trend and seasonal indices."],
+["t10","Which accuracy measure penalizes large errors most?",["RMSE","MAE","Bias","MAPE"],"Squaring errors weights big misses."],
+["t10","Errors (actual − forecast) average +12 units per period. This shows:",["Under-forecasting bias","Over-forecasting bias","Perfect accuracy","High RMSE only"],"Positive bias = actuals above forecast."],
+["t10","Why is MAPE misleading for very slow-selling items?",["Dividing by tiny actuals inflates the percentage","It ignores the sign of errors","It squares the errors","It needs two seasons of data"],"Use WAPE or MAE instead."],
+["t10","What is the correct order of the demand planning process?",["Statistical baseline → market intelligence → consensus forecast","Consensus → baseline → market intelligence","Market intelligence → consensus → baseline","Baseline → consensus → market intelligence"],"The consensus is agreed in S&OP."],
+["t10","Which is NOT one of the three parts of a linear programming model?",["Market intelligence","Decision variables","Objective function","Constraints"],"Variables, objective, constraints."],
+["t10","Which LP assumption makes sensitivity analysis essential?",["Certainty (data known)","Linearity","Divisibility","Non-negativity"],"Real data are rarely certain."],
+["t10","A shadow price of $28 per picking hour means:",["One more hour adds $28, so paying up to $28/hour for capacity is worthwhile","Picking costs $28 per hour","Picking has spare capacity","The plan is infeasible"],"Shadow prices value one more unit of a constraint."],
+["t10","“Make 2,480 in-house, buy 520” is an example of:",["Prescriptive analytics","Predictive analytics","Descriptive analytics","Diagnostic analytics"],"Predictive would say “demand ≈ 4,800”."],
+["t10","Which of these is one of the eight lean wastes?",["Waiting","Forecasting","Benchmarking","Smoothing"],"DOWNTIME: defects, overproduction, waiting, non-utilized talent, transportation, inventory, motion, extra processing."]
 ];
 
 /* ---------- short essays: [topic, prompt, [elements], tip, fromMock] ---------- */
@@ -2318,7 +2793,17 @@ const ESSAYS = [
 ["t8","A distributor's pickers make frequent errors (wrong item, wrong quantity) and productivity is falling. Compare paper, RF scanning, pick-to-light, voice and batch picking, recommend an approach, and explain where RFID would and wouldn't help.",
  ["Errors cost money: wrong item, wrong quantity, returns, safety; aim for first-time right through poka-yoke","Paper: cheap, but no automatic data capture or verification","RF scanner: scanning confirms the item; real-time direction","Pick-to-light: lights show location and quantity, the picker presses to confirm","Voice: hands-free, ergonomic, automated data capture, verification steps; significant investment; speaker-independent vs speaker-dependent","Batch picking: several orders per trip raises productivity and accuracy","Recommendation tied to the order profile and budget, with a KPI (pick accuracy, lines per labour hour)","RFID reads many tags without line of sight, but is limited by liquids, curved or condensation-prone surfaces, high-speed lines and tag cost ($0.04–0.08 up to $70)"],"Compare on accuracy, productivity and cost, then recommend."],
 ["tech","Using the UIC study (Pagano & Liotine), explain the four technology tiers and argue why end-to-end visibility and integration matter more than any single technology. Give at least three technologies with their study examples.",
- ["Maturing (35%, projected 80–90%): optimization, sensors/telematics, cloud, data warehousing, AS/RS","Growth (~20%): mobility, wearables, analytics, social media","Emerging (10%): 3D printing, drones, autonomous vehicles","Exponential (new): blockchain, IoT, virtual reality, machine learning","Why invest: ROI, operational efficiency and customer responsiveness, which all need end-to-end visibility (Titze & Barger)","Examples: GT Nexus cloud hub, UPS ORION analytics, Vuzix + SAP AR picking, Zebra RFID, Mecalux/Bastian AS/RS, PINC Air drones","Data is the backbone: cloud, sensors and warehousing feed analytics","Impact is collective: value comes from integrating technologies, not using them alone"],"Tier → adoption figure → examples, then the visibility and integration argument."]
+ ["Maturing (35%, projected 80–90%): optimization, sensors/telematics, cloud, data warehousing, AS/RS","Growth (~20%): mobility, wearables, analytics, social media","Emerging (10%): 3D printing, drones, autonomous vehicles","Exponential (new): blockchain, IoT, virtual reality, machine learning","Why invest: ROI, operational efficiency and customer responsiveness, which all need end-to-end visibility (Titze & Barger)","Examples: GT Nexus cloud hub, UPS ORION analytics, Vuzix + SAP AR picking, Zebra RFID, Mecalux/Bastian AS/RS, PINC Air drones","Data is the backbone: cloud, sensors and warehousing feed analytics","Impact is collective: value comes from integrating technologies, not using them alone"],"Tier → adoption figure → examples, then the visibility and integration argument."],
+["t9","You are the analytics consultant for Walmart's regional network, which has stockouts of fast sellers, excess slow movers, rising transport costs, late deliveries and poor supplier visibility. Explain how the four types of analytics would help, name five KPIs, and give three implementation challenges with solutions.",
+ ["Data to collect: POS/sales, inventory by DC and store, supplier deliveries, shipments/TMS, external (weather, promotions)","Descriptive: dashboards of stockouts, inventory by SKU, transport cost, supplier on-time (what happened)","Diagnostic: drill-down / Pareto to find causes (late replenishment, poor forecasts, bad master data, carriers)","Predictive: ML / time-series demand forecasting with drivers (weather, events, promotions); predict supplier delays","Prescriptive: LP / Solver for transport routes and inventory allocation across DCs","KPIs (any five): OTIF, fill rate, in-stock rate, inventory turnover / days of supply, transport cost per unit, supplier on-time, forecast accuracy","Technologies: AI/ML, IoT/RFID, cloud, BI dashboards","Challenges → solutions: data quality → governance/MDM; silos → integrate ERP/WMS/TMS; skills → training; cost → cloud; resistance → change management"],"Walk the four types in order, then KPIs, then challenges."],
+ ["t9","Explain why master data management and data governance matter for supply chain analytics. Use the six data quality dimensions, the four data roles and at least one real failure.",
+ ["MDM definition: accurate, consistent, complete, standardized, accessible shared data; one golden record","Master data reused in every transaction, so one error repeats thousands of times","Six dimensions with SC examples: accuracy (phantom inventory), completeness (missing dims), consistency (case vs each), timeliness (stale lead times), validity (ship before order), uniqueness (duplicate suppliers)","Roles: owner (accountable leader), steward (daily rules & fixes), custodian (IT), consumer (uses & reports)","Governance elements: standards, access, quality rules, security, auditing","1-10-100 rule: prevent at entry","Failure: Target Canada (item master → empty shelves, full DCs) or Knight Capital (controls must be automatic)","Conclusion: data quality is a go-live criterion; bad data makes analytics and AI wrong"],"Definition → dimensions with examples → roles → failure → lesson."],
+ ["t9","Design a supply chain balanced scorecard for a retailer. Explain the four perspectives with two KPIs each, the cause-and-effect logic, and why it beats financial-only measurement.",
+ ["Financial: SC cost % of revenue, carrying cost, cash-to-cash","Customer: OTIF, perfect order rate, satisfaction","Internal process: order cycle time, forecast accuracy, pick accuracy","Learning & growth: training hours, analytics skills, data quality","Cause-and-effect bottom-up: skills & data → processes → customer → financial (Kaplan & Norton 1992)","Financial = lagging; lower perspectives = leading indicators","Beats traditional: balances cost with service, long-term, cross-functional (cheapest-supplier example)","Build: 3–4 KPIs per perspective, target and owner each, 12–16 on one page; limits: KPI choice, data, metric fixation"],"Two KPIs per perspective, then the chain, then the comparison."],
+ ["t10","Compare forecasting methods (SMA, WMA, exponential smoothing, Holt-Winters) and explain how you would measure and improve forecast accuracy, including the demand planning process.",
+ ["SMA: average of last n; stable demand; larger n smoother but slower (example 240)","WMA: recent weighted more, weights sum to 1 (242)","SES: F(t+1) = F(t) + α(A − F); α controls responsiveness (230)","Holt-Winters: level, trend, seasonality; additive vs multiplicative; ≥ 2 seasons","All simple methods lag a trend","Accuracy: MAE (units), RMSE (big errors), MAPE (%, fails near zero → WAPE), bias (sign shows under/over)","Look at both accuracy and bias","Process: statistical baseline → market intelligence → consensus in S&OP; measure forecast value added; human in the loop"],"Method → formula → when to use, then the error measures."],
+ ["t10","Explain prescriptive analytics using a linear programming transportation model. Describe the three parts of an LP, its assumptions, and how sensitivity and scenario analysis support the decision.",
+ ["Prescriptive = recommends the best decision, not just a prediction (make 2,480, buy 520 vs demand ≈ 4,800)","Decision variables: units shipped from each DC to each region (4 × 6 = 24)","Objective: minimize SUMPRODUCT(cost, shipments)","Constraints: supply ≤ DC capacity, demand met, non-negativity","Assumptions: linearity, divisibility, certainty","Sensitivity: shadow price = value of one more unit of capacity (0 = spare)","Scenarios: Calgary closes → infeasible; BC demand +30%; uniform fuel rise doesn't change the plan","Human in the loop: managers decide using judgment the model lacks"],"Define, build the model, then test it."]
 ];
 
 /* ---------- flashcards: [topic, term, definition] ---------- */
@@ -2569,7 +3054,84 @@ const F = [
 ["tech","Social media in SC","Collective intelligence across partners. Procurious.com; CH Robinson TMC Connect (Dec 2009)."],
 ["tech","Drones","20% of logistics orgs by 2020; FAA-regulated. Inspection, yard tracking (PINC Air), last mile (Amazon Prime Air, Domino's)."],
 ["tech","AS/RS types","Horizontal & vertical carousels, vertical lift modules, fixed-aisle S/R. Providers: Mecalux, Bastian. Needs warehouse redesign."],
-["tech","Study key takeaways","Visibility is the goal · adoption varies by tier · data is the backbone · impact is collective."]
+["tech","Study key takeaways","Visibility is the goal · adoption varies by tier · data is the backbone · impact is collective."],
+["t9","Demand management","Tailoring capacity to demand, or managing the level of demand with marketing/SCM levers. Shapes demand, balances it with supply; broader than forecasting."],
+["t9","Forecasting vs demand mgmt vs planning","Forecasting predicts · demand management influences (promos, pricing) · planning selects actions in anticipation of the forecast."],
+["t9","Demand planning","Statistical forecast + market intelligence, driven by sales & marketing, presented in S&OP; produces the “One Plan”; works at product-family level at minimum cost."],
+["t9","Demand planning steps (7)","Gather data → measure & clean → baseline forecast → planner review → validate → approve & submit → continuous improvement."],
+["t9","Core components of demand mgmt","Forecasting predicts · demand analysis explains · supply planning prepares capacity · S&OP aligns one plan."],
+["t9","Independent vs dependent demand","Independent: finished goods, forecast it. Dependent: components driven by it, calculate from the BOM (MRP)."],
+["t9","Levels of forecasts","Strategic 1–5+ yrs (sales $, capacity, network) · Tactical 3–18 mo (family volume, S&OP) · Operational days–weeks (SKU × location, replenishment)."],
+["t9","Forecasting principles","Rarely perfect (give a range) · groups beat items · short horizons beat long · simple often beats complex · judgment for promos/new products."],
+["t9","Planning horizon vs time bucket","Horizon: how far ahead. Bucket: the time unit (day, week, month, quarter)."],
+["t9","Five time-series characteristics","Trend · seasonal · cyclical · random (unexplained noise) · irregular (one-time, explainable: remove before modelling)."],
+["t9","Forecasting process","Decide what to forecast → collect & analyze data → explore patterns → select method → generate & validate → monitor accuracy."],
+["t9","Delphi method","Consensus from a panel of experts through anonymous rounds; reduces groupthink and dominance by seniors."],
+["t9","Qualitative methods","Delphi, market research/surveys, executive opinion & sales force, end-use. Responsive, use soft info, but biased and few variables."],
+["t9","Quantitative methods","Time series, moving averages, exponential smoothing, index numbers, regression, econometric, input-output. Objective but only as good as data; slow to react."],
+["t9","DIKW chain","Data → information → knowledge → wisdom; value appears only when a decision changes (order lines → OTIF West 89% → carrier → shift volume)."],
+["t9","Data by structure","Structured (ERP tables) · semi-structured (IoT JSON, EDI, XML) · unstructured (emails, contracts, photos)."],
+["t9","Six data quality dimensions","Accuracy · completeness · consistency · timeliness · validity · uniqueness."],
+["t9","Invalid vs inaccurate data","Invalid breaks a rule/format (negative lead time). Inaccurate follows rules but doesn't match reality (10 days vs real 20)."],
+["t9","Phantom inventory","System shows stock the shelf doesn't have → no reorder → stockout. An accuracy problem."],
+["t9","1-10-100 rule","$1 to prevent an error at entry, $10 to fix later, $100 if it reaches the customer (Labovitz & Chang, rule of thumb)."],
+["t9","Master data management (MDM)","Creating and governing critical shared data so it's accurate, consistent, complete, standardized, accessible. Goal: one golden record."],
+["t9","Golden record","One trusted record per item, vendor or customer, built by matching and merging duplicates, published back to every system."],
+["t9","Master data domains","Product/item (SKU, GTIN, UoM, case pack) · customer · supplier (lead time, MOQ) · location (GLN) · asset & carrier."],
+["t9","Data owner vs steward vs custodian vs consumer","Owner: business leader accountable · steward: daily rules & fixes · custodian: IT storage & security · consumer: uses data, reports issues."],
+["t9","Data governance elements","Ownership, stewardship, standards, access controls, quality rules, security, auditing."],
+["t9","Data lifecycle","Capture → store → integrate → cleanse → analyze & share → archive/retire; governance spans every stage."],
+["t9","ETL vs ELT","Extract → transform (clean, map keys, convert units, join) → load. ELT loads raw data first, transforms in the platform."],
+["t9","Warehouse vs lake vs lakehouse","Warehouse: structured, modelled, trusted KPIs · lake: raw data of any type, cheap, exploration/IoT · lakehouse: both."],
+["t9","Four types of analytics","Descriptive: what happened? · diagnostic: why? · predictive: what's likely? · prescriptive: what should we do?"],
+["t9","Prescriptive analytics tools","Optimization, linear programming, simulation (Excel Solver)."],
+["t9","Coefficient of variation (CV)","σ ÷ mean; compares variability across SKUs. <0.5 stable, >1 erratic. SKU A101: 24.2 ÷ 143.2 = 0.17."],
+["t9","Mean vs median","Median is robust to outliers; better for skewed SC data. Use P95 for customer promises."],
+["t9","Cohort analysis","Groups sharing a start point (first order month) tracked over time: retention, supplier onboarding, launches."],
+["t9","OTIF","Orders on time AND in full ÷ total orders. 10-order example: on time 80%, in full 70%, OTIF 50%."],
+["t9","Fill rate","Units shipped ÷ units ordered (95.8%). Line and order fill rates are stricter (order = 70%)."],
+["t9","Inventory turnover & days of supply","Turns = COGS ÷ avg inventory. Days of supply ≈ 365 ÷ turns. Costco ≈ 12× ≈ 30 days."],
+["t9","Gross margin & SC cost %","Margin = (Rev − COGS) ÷ Rev = 36%. SC cost % = $4.5M ÷ $50M = 9%."],
+["t9","Perfect order: count vs multiply","Counting 100 orders = 83%; multiplying 93×95×96×99 ≈ 84% (assumes independence). Count when you have order data."],
+["t9","KPI cascade (line of sight)","Strategic (cash-to-cash, SC cost %) → tactical (turnover, OTIF, forecast accuracy) → operational (pick accuracy, dock-to-stock)."],
+["t9","Benchmarking steps","Select KPIs → peer group → align definitions → measure gap to median & best-in-class → prioritize biggest gaps. APQC, Gartner, SCOR."],
+["t9","Balanced scorecard (4)","Financial · customer · internal process · learning & growth (Kaplan & Norton, HBR 1992)."],
+["t9","Lagging vs leading indicators","Financial results lag (what happened). Learning & process measures lead (early warning). Read the scorecard bottom-up."],
+["t9","Pick accuracy belongs to…","Internal process perspective: measures how well a warehouse process is executed."],
+["t9","Cycle service level","Probability of not stocking out during a replenishment cycle; sets safety stock. Cost rises steeply near 100%."],
+["t9","Customer profitability matrix","Passive (high price, low cost) · carriage trade (high, high) · bargain basement (low, low) · aggressive (low price, high cost)."],
+["t9","Chart choice","Bar: categories · line: trend · scatter: relationship · heatmap: grid (fill rate by DC × week) · waterfall: build-up."],
+["t9","Dashboard mistakes","3D, many-slice pies, truncated axes, rainbow colours, too many KPIs (keep 5–7), no context."],
+["t9","Power BI steps","Get data → Power Query (transform) → model → DAX measures → visualize & share."],
+["t9","Knight Capital 2012","Faulty deployment sent erroneous orders: ≈US$440M lost in under an hour. Controls must be automatic."],
+["t9","Data failure lesson (Target Canada)","Data quality is a go-live criterion, not a clean-up task for later."],
+["t10","Analytics ladder","Descriptive → diagnostic → predictive → prescriptive, plus scenario analysis (“what could happen?”)."],
+["t10","Forecasting vs scenario analysis","Forecasting estimates the most likely future; scenarios explore several plausible futures and prepare responses."],
+["t10","Human in the loop","Models and AI recommend; managers decide, covering relationships, strategy, ethics and data errors."],
+["t10","Simple moving average (SMA)","Average of the last n periods. Week 9 SMA(3) = (240+230+250) ÷ 3 = 240. Larger n = smoother, slower."],
+["t10","Weighted moving average (WMA)","Recent periods weigh more; weights sum to 1. 0.5×250 + 0.3×230 + 0.2×240 = 242."],
+["t10","Exponential smoothing (SES)","F(t+1) = F(t) + α(A(t) − F(t)). α = 0.3: 221.5 + 0.3 × 28.5 = 230. Higher α = more responsive."],
+["t10","Holt-Winters","Triple smoothing: level, trend, seasonality. Additive (fixed swings) vs multiplicative (grow with volume). Needs ≥ 2 seasons."],
+["t10","MAE / MAD","Average absolute error in units. Example: 52 ÷ 6 = 8.7."],
+["t10","RMSE","√(average squared error); penalizes big errors. Example: √82.3 = 9.1."],
+["t10","MAPE","Average |error| ÷ actual × 100 (7.3%). Misleading near zero: use WAPE or MAE."],
+["t10","Bias","Average error (actual − forecast). Positive = under-forecasting; negative = over-forecasting. Example +0.3."],
+["t10","Demand planning process","Statistical baseline → market intelligence → consensus forecast in S&OP."],
+["t10","Forecast value added (FVA)","Compare baseline accuracy with the adjusted forecast; if adjustments hurt, they're bias."],
+["t10","AI forecasting tools","Forecast Pro, Amazon Forecast (closed to new customers 2024), SAP IBP, ChatGPT/Copilot (verify outputs)."],
+["t10","Prescriptive analytics","Recommends the optimal decision (make 2,480, buy 520…), not just a prediction. Main tool: LP with Solver."],
+["t10","LP: three parts","Decision variables (what we control) · objective function (min cost / max profit) · constraints (capacity, demand, ≥ 0)."],
+["t10","LP assumptions","Linearity · divisibility (fractions allowed) · certainty (rarely true → sensitivity analysis)."],
+["t10","Shadow price","Value of one more unit of a constrained resource. $28/picking hour → pay up to $28/hour. 0 = spare capacity."],
+["t10","Uniform fuel increase","+20% on all routes keeps relative costs, so the optimal plan doesn't change; only total cost rises."],
+["t10","Transportation LP (lab)","4 DCs × 6 regions; minimize SUMPRODUCT(cost, shipments); supply ≤ capacity, demand met, ≥ 0. Calgary closed → infeasible."],
+["t10","Eight wastes (DOWNTIME)","Defects, Overproduction, Waiting, Non-utilized talent, Transportation, Inventory, Motion, Extra processing."],
+["t10","Value stream mapping","Biggest improvement opportunity is usually the waiting time between steps, not the value-added work."],
+["t10","Monte Carlo simulation","Thousands of random trials from input distributions to show the range and probability of outcomes."],
+["t9","WAPE","Weighted absolute percentage error: Σ|error| ÷ Σactual × 100. Use instead of MAPE when sales are low (standard definition; named in Week 11's objectives)."],
+["t9","Tracking signal","Σ(error) ÷ MAD. Beyond about ±4 means the forecast is consistently biased and needs review (standard definition; named in Week 11's objectives)."],
+["t9","Regression forecasting","Causal model: simple y = a + bx (demand vs one driver such as price); multiple regression uses several drivers (standard definition; named in Week 11's objectives)."],
+["t9","Seasonal index","Season average ÷ overall average (1.20 = 20% above normal). Deseasonalize, forecast, then multiply back (standard definition)."]
 ];
 
 /* ---------- build question objects ---------- */
@@ -2578,7 +3140,7 @@ TF.forEach((q, i) => QUESTIONS.push({ id: "tf" + i, type: "tf", topic: q[0], ste
 MC.forEach((q, i) => QUESTIONS.push({ id: "mc" + i, type: "mc", topic: q[0], stem: q[1], correct: q[2][0], options: q[2], why: q[3], mock: q[4] || 0 }));
 const ESSAY_OBJS = ESSAYS.map((e, i) => ({ id: "es" + i, topic: e[0], prompt: e[1], elements: e[2], tip: e[3], mock: e[4] || 0 }));
 /* mock-quiz format per scope: [true/false, multiple choice]. Quiz 1 mock was 12 + 8, Quiz 2 mock 10 + 8 */
-const MOCK_FMT = { q1: [12, 8], mock1: [12, 8], mid: [10, 30] };
+const MOCK_FMT = { q1: [12, 8], mock1: [12, 8], mid: [10, 30], fin: [20, 40] };
 function mockFmt(scope) { return MOCK_FMT[scope] || [10, 8]; }
 const CARDS = F.map((c, i) => ({ id: "c" + i, topic: c[0], term: c[1], def: c[2] }));
 
@@ -2641,7 +3203,7 @@ function renderDashboard() {
     const when = isToday ? (next.end ? "Under way" : "Today") : n === 1 ? "Tomorrow" : n + "<small>days</small>";
     let actions = "";
     if (next.quizSet) {
-      actions = '<div class="btn-row"><button class="btn primary" data-goto="quiz" data-quizscope="' + next.quizSet + '" data-quizformat="mock">Practise this quiz</button><button class="btn" data-goto="notes" data-note="' + ({ q1: "t3", q2: "t7", q3: "t7", mid: "midterm-notes" }[next.quizSet]) + '">' + (next.quizSet === "mid" ? "Midterm key notes" : "Review notes") + '</button><button class="btn" data-goto="cards">Flashcards</button></div>';
+      actions = '<div class="btn-row"><button class="btn primary" data-goto="quiz" data-quizscope="' + next.quizSet + '" data-quizformat="mock">' + (next.quizSet === "fin" ? "Practice final" : next.quizSet === "mid" ? "Practice midterm" : "Practise this quiz") + '</button><button class="btn" data-goto="notes" data-note="' + ({ q1: "t3", q2: "t7", q3: "t7", mid: "midterm-notes", fin: "midterm-notes" }[next.quizSet]) + '">' + (next.quizSet === "mid" || next.quizSet === "fin" ? "Final exam key notes" : "Review notes") + '</button><button class="btn" data-goto="cards">Flashcards</button></div>';
     }
     box.innerHTML = '<span class="label">' + (isToday ? "Happening today" : "Next graded item") + '</span>' +
       '<div class="when num">' + when + '</div><h2>' + esc(next.title) + '</h2><dl class="kv">' +
@@ -2744,7 +3306,7 @@ document.getElementById("csAll").addEventListener("click", e => {
 });
 /* top-right search: results drop down over any tab */
 const gSearch = document.getElementById("gSearch"), gPanel = document.getElementById("gPanel");
-const TOPIC_ALIAS = { scor: "week 1 scor ds supply chain operations reference", t1: "topic 1 week 1", t2: "topic 2 week 2", t3: "topic 3 week 3", t4: "topic 4 week 4 erp", t5: "topic 5 week 5 erp", t6: "topic 6 week 6", t7: "topic 7 week 7", t8: "topic 8 week 8", tech: "reading chapter 2 ch. 2 pagano liotine uic", t9: "topic 9 week 11", t10: "topic 10 week 12" };
+const TOPIC_ALIAS = { scor: "week 1 scor ds supply chain operations reference", t1: "topic 1 week 1", t2: "topic 2 week 2", t3: "topic 3 week 3", t4: "topic 4 week 4 erp", t5: "topic 5 week 5 erp", t6: "topic 6 week 6", t7: "topic 7 week 7", t8: "topic 8 week 8", tech: "reading chapter 2 ch. 2 pagano liotine uic", t9: "topic 9 week 11 module 8 module 9", t10: "topic 10 week 12 module 10" };
 function topicOf(x) { return x.t || (topicById[x.note] ? x.note : null); }
 function indexWithSheet() {
   if (!SIDX) {
@@ -2759,7 +3321,7 @@ let gAll = {};
 /* smart search: understands questions, abbreviations, plurals and typos, and always suggests something */
 const STOP = new Set("what whats is are was were be the a an of does do did how why which who where when in on at to for from by with into explain define definition describe meaning mean means tell me about list name give example examples can could would should will i you we it its this that these those and or vs versus difference differences between compare contrast main key role purpose please help find show us some any most system systems concept called type types kind calculate calculated calculation compute work works used use".split(" "));
 const SYN = { created: ["credit", "coin", "invent", "introduc", "origin"], invented: ["credit", "coin", "creat", "introduc", "origin"], coined: ["credit", "creat", "introduc"], fail: ["fail", "lesson"], failed: ["fail", "lesson"], cost: ["cost", "tco"], cheapest: ["cheap", "lowest"], fastest: ["fast", "speed"], stops: ["stop", "fail"] };
-const ABBR = { wes: "warehouse execution", wms: "warehouse management", wcs: "warehouse control", tms: "transportation management", mes: "manufacturing execution", erp: "enterprise resource planning", aps: "advanced planning", mrp: "material requirements", crm: "customer relationship", oms: "order management", srm: "supplier relationship", scem: "event management", edi: "electronic data interchange", api: "application programming", asn: "advance ship", rfid: "radio frequency", amr: "autonomous mobile", agv: "automated guided", oee: "overall equipment", atp: "available to promise", ctp: "capable to promise", cpfr: "collaborative planning", vmi: "vendor managed", pos: "point of sale", tbl: "triple bottom", ptl: "pick to light", rpa: "robotic process", otif: "on time in full", ppm: "parts per million", tco: "total cost of ownership", kpi: "key performance", plc: "programmable logic", scada: "supervisory control", iot: "internet of things", iiot: "industrial internet", ml: "machine learning", ai: "artificial intelligence", dtc: "direct to consumer", tps: "transaction processing", mis: "management information", dss: "decision support", eis: "executive information", saas: "software as a service", paas: "platform as a service", iaas: "infrastructure as a service", asrs: "automated storage", oltp: "online real-time", ascm: "association for supply chain", scor: "supply chain operations reference", mape: "mean absolute percentage", bom: "bill of materials", gl: "general ledger", po: "purchase order", ar: "accounts receivable", ap: "accounts payable", sku: "stock keeping", dc: "distribution center", npv: "net present value", roi: "return on investment", esg: "environmental social" };
+const ABBR = { wes: "warehouse execution", wms: "warehouse management", wcs: "warehouse control", tms: "transportation management", mes: "manufacturing execution", erp: "enterprise resource planning", aps: "advanced planning", mrp: "material requirements", crm: "customer relationship", oms: "order management", srm: "supplier relationship", scem: "event management", edi: "electronic data interchange", api: "application programming", asn: "advance ship", rfid: "radio frequency", amr: "autonomous mobile", agv: "automated guided", oee: "overall equipment", atp: "available to promise", ctp: "capable to promise", cpfr: "collaborative planning", vmi: "vendor managed", pos: "point of sale", tbl: "triple bottom", ptl: "pick to light", rpa: "robotic process", otif: "on time in full", ppm: "parts per million", tco: "total cost of ownership", kpi: "key performance", plc: "programmable logic", scada: "supervisory control", iot: "internet of things", iiot: "industrial internet", ml: "machine learning", ai: "artificial intelligence", dtc: "direct to consumer", tps: "transaction processing", mis: "management information", dss: "decision support", eis: "executive information", saas: "software as a service", paas: "platform as a service", iaas: "infrastructure as a service", asrs: "automated storage", oltp: "online real-time", ascm: "association for supply chain", scor: "supply chain operations reference", mape: "mean absolute percentage", bom: "bill of materials", gl: "general ledger", po: "purchase order", ar: "accounts receivable", ap: "accounts payable", sku: "stock keeping", dc: "distribution center", npv: "net present value", roi: "return on investment", esg: "environmental social", mae: "mean absolute error", mad: "mean absolute", rmse: "root mean squared", wape: "weighted absolute", ses: "exponential smoothing", sma: "simple moving average", wma: "weighted moving average", mdm: "master data management", etl: "extract transform", elt: "extract load", bi: "business intelligence", bsc: "balanced scorecard", cv: "coefficient of variation", lp: "linear programming", fva: "forecast value added", iqr: "interquartile", gtin: "global trade item", gln: "global location number", moq: "minimum order quantity", uom: "unit of measure", cogs: "cost of goods sold", sla: "service level agreement", vsm: "value stream", apqc: "benchmarking", dax: "power bi", json: "semi-structured" };
 const ABBR_REV = Object.entries(ABBR).sort((a, b) => b[1].length - a[1].length);
 function escRe(w) { return w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
 function stem(w) { return w.length > 4 ? w.replace(/(ies|es|s)$/, "").replace(/(ing|ed)$/, "") : w; }
@@ -2898,28 +3460,28 @@ document.querySelector('[data-panel="cheat"]').addEventListener("click", e => { 
 
 /* exam prep checklist, shown in the 10 days before the midterm */
 const PREP = [
-  ["Read the Midterm Cheat Sheet tab top to bottom", "cheat", ""],
-  ["Skim Midterm Terminology and Key Notes so you know where everything is", "notes", ' data-note="midterm-terms"'],
-  ["Pick 2 of the 6 likely essays and read their model answers", "notes", ' data-note="midterm"'],
-  ["Weeks 1–3 review set (aim for 80%)", "quiz", ' data-quizscope="q1" data-quizformat="mixed"'],
-  ["Weeks 4–7 review set (aim for 80%)", "quiz", ' data-quizscope="q2" data-quizformat="mixed"'],
-  ["Week 8 + the Ch. 2 reading", "quiz", ' data-quizscope="w8" data-quizformat="mixed"'],
-  ["Midterm flashcards until “still learning” is empty", "cards", ' data-cardscope="mid"'],
-  ["Practice midterm (10 true/false + 30 multiple choice)", "quiz", ' data-quizscope="mid" data-quizformat="mock"'],
+  ["Skim the Final Exam Cheat Sheet tab top to bottom", "cheat", ""],
+  ["Read Weeks 11 and 12 notes (the newest material)", "notes", ' data-note="t9"'],
+  ["Know where things are: Terminology, Key Notes, Essays and the top-right search", "notes", ' data-note="midterm-terms"'],
+  ["Pick 2–3 likely essays and read their model answers", "notes", ' data-note="midterm"'],
+  ["Week 11 practice (aim for 80%)", "quiz", ' data-quizscope="w11" data-quizformat="mixed"'],
+  ["Week 12 practice (aim for 80%)", "quiz", ' data-quizscope="w12" data-quizformat="mixed"'],
+  ["Practice final (20 true/false + 40 multiple choice)", "quiz", ' data-quizscope="fin" data-quizformat="mock"'],
+  ["Try the forecast & accuracy calculator", "labs", ' data-lab="forecast"'],
   ["Retry every question you missed", "quiz", ' data-quizscope="missed" data-quizformat="mixed"']
 ];
-let prepDone = store.get("midPrep", {});
+let prepDone = store.get("finPrep", {});
 function renderExamPrep() {
-  const box = document.getElementById("examPrep"), n = daysBetween(T0, parseD(MIDTERM.date));
-  box.hidden = n < -3 || n > 10; if (box.hidden) return;
-  const done = PREP.filter((p, i) => prepDone[i]).length, best = wkScores.mid;
-  box.innerHTML = '<div class="panel-head"><h3>Midterm prep' + (n === 0 ? " · today" : n === 1 ? " · tomorrow" : n > 1 ? " · in " + n + " days" : "") + '</h3><span class="pill' + (done === PREP.length ? " good" : "") + ' num">' + done + "/" + PREP.length + ' done</span></div>' +
-    '<p class="muted" style="margin:0">Wed Nov 4, 11:00 a.m., Room 7-383 · open book · all topics except Topic 6 · 10 true/false, 30 multiple choice, 1 essay of 6 · 20%. ' + (best != null ? 'Best practice midterm: <b class="num">' + best + '%</b>.' : "No practice midterm yet.") + '</p>' +
+  const box = document.getElementById("examPrep"), n = daysBetween(T0, parseD(FINAL.date)), left = daysBetween(T0, parseD(FINAL.end));
+  box.hidden = left < 0 || n > 14; if (box.hidden) return;
+  const done = PREP.filter((p, i) => prepDone[i]).length, best = wkScores.fin;
+  box.innerHTML = '<div class="panel-head"><h3>Final exam prep' + (n > 1 ? " · window opens in " + n + " days" : n === 1 ? " · window opens tomorrow" : left === 0 ? " · last day of the exam window" : " · exam window open, " + left + " day" + (left === 1 ? "" : "s") + " left") + '</h3><span class="pill' + (done === PREP.length ? " good" : "") + ' num">' + done + "/" + PREP.length + ' done</span></div>' +
+    '<p class="muted" style="margin:0">Exam window ' + fmt(parseD(FINAL.date)) + "–" + fmt(parseD(FINAL.end)) + ' · your date, time and room are in myStudentSystem · open book · every topic, Weeks 1–12 · 30%. ' + (best != null ? 'Best practice final: <b class="num">' + best + '%</b>.' : "No practice final yet.") + '</p>' +
     '<div class="meter"><i style="width:' + (done / PREP.length * 100) + '%"></i></div>' +
     '<ul class="check-list" id="prepList">' + PREP.map((p, i) => '<li style="display:flex;justify-content:space-between;gap:10px;align-items:center"><label><input type="checkbox" data-i="' + i + '"' + (prepDone[i] ? " checked" : "") + '><span>' + p[0] + '</span></label><button class="btn" data-goto="' + p[1] + '"' + p[2] + '>Go</button></li>').join("") + '</ul>' +
-    '<div class="btn-row"><button class="btn primary" data-goto="cheat">Open the cheat sheet</button><button class="btn" data-goto="notes" data-note="midterm-terms">Midterm Terminology</button><button class="btn" data-goto="notes" data-note="midterm-notes">Key Notes</button><button class="btn" data-goto="quiz" data-quizscope="mid" data-quizformat="mock">Practice midterm</button></div>';
+    '<div class="btn-row"><button class="btn primary" data-goto="cheat">Open the cheat sheet</button><button class="btn" data-goto="notes" data-note="midterm-terms">Final Exam Terminology</button><button class="btn" data-goto="notes" data-note="midterm-notes">Key Notes</button><button class="btn" data-goto="quiz" data-quizscope="fin" data-quizformat="mock">Practice final</button></div>';
 }
-document.getElementById("examPrep").addEventListener("change", e => { const c = e.target.closest("input[data-i]"); if (!c) return; prepDone[c.dataset.i] = c.checked; store.set("midPrep", prepDone); renderExamPrep(); });
+document.getElementById("examPrep").addEventListener("change", e => { const c = e.target.closest("input[data-i]"); if (!c) return; prepDone[c.dataset.i] = c.checked; store.set("finPrep", prepDone); renderExamPrep(); });
 
 /* ---------- schedule ---------- */
 function renderSchedule() {
@@ -3011,8 +3573,8 @@ document.getElementById("calToday").onclick = () => { calMonth = T0 < TERM_START
 
 /* ---------- notes ---------- */
 const toc = document.getElementById("notesToc");
-const MIDTERM = EVENTS.find(e => e.quizSet === "mid");
-toc.innerHTML = '<div class="toc-week now"><span class="label">Midterm · ' + DAYS[parseD(MIDTERM.date).getDay()] + " " + fmt(parseD(MIDTERM.date)) + '</span><button data-topic="midterm-terms" aria-pressed="false"><span class="ttl">Midterm Terminology</span><span class="muted" style="font-size:.8rem">Every term, grouped by topic</span></button><button data-topic="midterm-notes" aria-pressed="false"><span class="ttl">Midterm Key Notes</span><span class="muted" style="font-size:.8rem">Main points per topic</span></button><button data-topic="midterm" aria-pressed="false"><span class="ttl">Essays, Formulas &amp; Traps</span><span class="muted" style="font-size:.8rem">6 likely essays, formula sheet</span></button></div>' + WEEK_NUMS.map(n => '<div class="toc-week' + (n === currentWeekNum() ? ' now' : '') + '"><span class="label">Week ' + n + ' · ' + WEEK_INFO[n].dates + (n === currentWeekNum() ? ' · this week' : '') + '</span>' +
+const MIDTERM = EVENTS.find(e => e.quizSet === "mid"), FINAL = EVENTS.find(e => e.quizSet === "fin");
+toc.innerHTML = '<div class="toc-week now"><span class="label">Final exam · ' + fmt(parseD(FINAL.date)) + "–" + fmt(parseD(FINAL.end)) + '</span><button data-topic="midterm-terms" aria-pressed="false"><span class="ttl">Final Exam Terminology</span><span class="muted" style="font-size:.8rem">Every term, grouped by topic</span></button><button data-topic="midterm-notes" aria-pressed="false"><span class="ttl">Final Exam Key Notes</span><span class="muted" style="font-size:.8rem">Main points per topic</span></button><button data-topic="midterm" aria-pressed="false"><span class="ttl">Essays, Formulas &amp; Traps</span><span class="muted" style="font-size:.8rem">Likely essays, formula sheet</span></button></div>' + WEEK_NUMS.map(n => '<div class="toc-week' + (n === currentWeekNum() ? ' now' : '') + '"><span class="label">Week ' + n + ' · ' + WEEK_INFO[n].dates + (n === currentWeekNum() ? ' · this week' : '') + '</span>' +
   weekTopics(n).map(t => '<button data-topic="' + t.id + '" aria-pressed="false"><span class="ttl">' + esc(t.title) + '</span><span class="muted" style="font-size:.8rem">' + t.when + (t.status === "nodeck" ? " · no deck this week" : t.status === "upcoming" ? " · not taught yet" : "") + '</span></button>').join("") + '</div>').join("");
 function openNote(id) {
   if (id.startsWith("midterm")) {
@@ -3032,7 +3594,7 @@ function openNote(id) {
 }
 /* midterm terminology: every card from a midterm topic, grouped by topic, filterable */
 const mtSearch = document.getElementById("mtSearch");
-const MT_TOPICS = TOPICS.filter(t => inScope(t.id, "mid") && CARDS.some(c => c.topic === t.id));
+const MT_TOPICS = TOPICS.filter(t => inScope(t.id, "fin") && CARDS.some(c => c.topic === t.id));
 function hl(text, q) { const t = esc(text), k = esc(q).toLowerCase(), i = t.toLowerCase().indexOf(k); return !q || i < 0 ? t : t.slice(0, i) + "<mark>" + t.slice(i, i + k.length) + "</mark>" + t.slice(i + k.length); }
 document.getElementById("mtTopicJump").innerHTML = '<span class="label" style="align-self:center">Jump to:</span>' + MT_TOPICS.map(t => '<button class="chip-btn" data-jump="gl-' + t.id + '">' + (t.code === "Reading" ? "Reading" : t.code) + ": " + esc(t.title.replace("Reading: ", "")) + '</button>').join("");
 function runSearch() {
@@ -3043,7 +3605,7 @@ function runSearch() {
     n += rows.length; if (!rows.length) return "";
     return '<section id="gl-' + t.id + '" style="display:grid;gap:8px"><h3>' + (t.code === "Reading" ? "" : t.code + " · ") + esc(t.title) + ' <span class="muted" style="font-size:.85rem;font-weight:400">' + rows.length + '</span></h3><div class="table-scroll"><table><tbody>' + rows.map(c => '<tr><td style="width:32%"><b>' + hl(c.term, lq ? q : "") + '</b></td><td>' + hl(c.def, lq ? q : "") + '</td></tr>').join("") + '</tbody></table></div></section>';
   }).join("") || '<p class="muted">No matches. Try a shorter word.</p>';
-  document.getElementById("mtCount").textContent = lq ? n + " matching terms" : n + " terms from every midterm topic. Type at least 2 letters to filter.";
+  document.getElementById("mtCount").textContent = lq ? n + " matching terms" : n + " terms from every topic. Type at least 2 letters to filter.";
   document.getElementById("mtTopicJump").hidden = !!lq;
 }
 mtSearch.addEventListener("input", runSearch); runSearch();
@@ -3348,6 +3910,28 @@ const LABS = [
   document.getElementById("twA").onclick = () => { a = 1 - a; draw(); };
   el.querySelector("#twEx").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { const x = EX[+b.dataset.k]; d = x[1]; a = x[2]; draw(); } });
   draw();
+}},
+{ id: "forecast", title: "Forecast & accuracy calculator", sub: "SMA, WMA, smoothing, MAE, RMSE, MAPE, bias", topic: "Week 12", render(el) {
+  const inp = (id, label, val, w) => '<div class="field" style="flex:1 1 ' + (w || 200) + 'px"><label class="label" for="' + id + '">' + label + '</label><input id="' + id + '" value="' + val + '" style="padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surface-2)"></div>';
+  el.innerHTML = '<div class="card" style="display:grid;gap:10px"><h3>1 · Forecast the next period</h3><div class="fc-tools">' + inp("fcD", "Demand history (oldest → newest, commas)", "200, 215, 190, 225, 210, 240, 230, 250", 320) + inp("fcN", "SMA periods (n)", "3", 90) + inp("fcW", "WMA weights (oldest → newest)", "0.2, 0.3, 0.5", 160) + inp("fcA", "Smoothing α", "0.3", 80) + inp("fcF1", "SES first forecast", "200", 100) + '</div><div class="readout" id="fcOut"></div><div class="table-scroll"><table id="fcTbl"></table></div></div>' +
+    '<div class="card" style="display:grid;gap:10px"><h3>2 · Measure forecast accuracy</h3><div class="fc-tools">' + inp("acA", "Actuals", "100, 120, 110, 130, 125, 140", 260) + inp("acF", "Forecasts", "110, 115, 120, 120, 130, 128", 260) + '</div><div class="readout" id="acOut"></div><p class="muted" id="acNote" style="margin:0"></p></div>' +
+    '<p class="muted">Defaults are the lecture examples (week 9: SMA 240, WMA 242, SES 230; accuracy: MAE 8.7, RMSE 9.1, MAPE 7.3%, bias +0.3). Error e = actual − forecast.</p>';
+  const nums = id => document.getElementById(id).value.split(/[,\s]+/).map(Number).filter(x => !isNaN(x) && x !== "");
+  const f1 = x => isFinite(x) ? (Math.round(x * 10) / 10).toLocaleString() : "–";
+  const big = (l, v, c) => '<div><span class="label">' + l + '</span><div class="big num" style="font-size:2rem' + (c ? ";color:" + c : "") + '">' + v + '</div></div>';
+  const run = () => {
+    const d = nums("fcD"), n = Math.max(1, Math.round(+document.getElementById("fcN").value || 3)), w = nums("fcW"), a = Math.min(1, Math.max(0, +document.getElementById("fcA").value || 0)), F1 = +document.getElementById("fcF1").value || d[0];
+    const wsum = w.reduce((x, y) => x + y, 0), sma = d.length >= n ? d.slice(-n).reduce((x, y) => x + y, 0) / n : NaN, wma = d.length >= w.length && w.length ? d.slice(-w.length).reduce((x, y, k) => x + y * w[k], 0) / (wsum || 1) : NaN;
+    const ses = [F1]; d.forEach((x, k) => ses.push(ses[k] + a * (x - ses[k])));
+    document.getElementById("fcOut").innerHTML = big("SMA(" + n + ")", f1(sma)) + big("WMA", f1(wma)) + big("SES α=" + a, f1(ses[d.length]), C.accent) + (Math.abs(wsum - 1) > 0.001 && w.length ? '<p class="muted" style="flex-basis:100%;margin:0">Weights add to ' + f1(wsum) + ', not 1, so the WMA was divided by their total.</p>' : "");
+    document.getElementById("fcTbl").innerHTML = '<thead><tr><th>Period</th><th>Actual</th><th>SES forecast</th><th>Error</th></tr></thead><tbody>' + d.map((x, k) => '<tr><td>' + (k + 1) + '</td><td class="num">' + x + '</td><td class="num">' + f1(ses[k]) + '</td><td class="num">' + f1(x - ses[k]) + '</td></tr>').join("") + '<tr><td><b>' + (d.length + 1) + '</b></td><td>?</td><td class="num"><b>' + f1(ses[d.length]) + '</b></td><td></td></tr></tbody>';
+    const A = nums("acA"), Fc = nums("acF"), m = Math.min(A.length, Fc.length), e = A.slice(0, m).map((x, k) => x - Fc[k]);
+    if (!m) { document.getElementById("acOut").innerHTML = ""; return; }
+    const mae = e.reduce((x, y) => x + Math.abs(y), 0) / m, rmse = Math.sqrt(e.reduce((x, y) => x + y * y, 0) / m), mape = e.reduce((x, y, k) => x + Math.abs(y) / A[k], 0) / m * 100, bias = e.reduce((x, y) => x + y, 0) / m, wape = e.reduce((x, y) => x + Math.abs(y), 0) / A.slice(0, m).reduce((x, y) => x + y, 0) * 100, ts = e.reduce((x, y) => x + y, 0) / (mae || 1);
+    document.getElementById("acOut").innerHTML = big("MAE / MAD", f1(mae)) + big("RMSE", f1(rmse)) + big("MAPE", f1(mape) + "%") + big("Bias", (bias > 0 ? "+" : "") + f1(bias), Math.abs(bias) > mae / 2 ? C.signal : C.good) + big("WAPE", f1(wape) + "%") + big("Tracking signal", f1(ts), Math.abs(ts) > 4 ? C.bad : C.ink);
+    document.getElementById("acNote").textContent = "Errors: " + e.map(f1).join(", ") + ". " + (bias > 0 ? "Positive bias: forecasts are too low (under-forecasting)." : bias < 0 ? "Negative bias: forecasts are too high (over-forecasting)." : "No bias.") + (Math.abs(ts) > 4 ? " Tracking signal is beyond ±4: the forecast is systematically off." : "") + " WAPE and tracking signal are standard measures named in Week 11's objectives.";
+  };
+  el.querySelectorAll("input").forEach(x => x.addEventListener("input", run)); run();
 }}
 ];
 const labToc = document.getElementById("labToc"), labBody = document.getElementById("labBody");
@@ -3364,12 +3948,13 @@ labToc.addEventListener("click", e => { const b = e.target.closest("button"); if
 /* ---------- flashcards ---------- */
 let known = store.get("known", {});
 const fcTopic = document.getElementById("fcTopic"), fcMode = document.getElementById("fcMode");
-const scopeOptions = '<option value="mid">Midterm set: all topics except Topic 6</option><option value="q1">Quiz 1 set: Weeks 1–3</option><option value="q2">Quiz 2 set: Weeks 4–7 (Week 7 is on the mock)</option><option value="q3">Quiz 3 set: Weeks 7, 8 &amp; 11 (Week 11 not taught yet)</option><option value="all">Everything so far</option>';
+const scopeOptions = '<option value="fin">Final exam set: every topic (Weeks 1–12)</option><option value="q3">Quiz 3 set: Weeks 7, 8 &amp; 11</option><option value="mid">Midterm set: all topics except Topic 6</option><option value="q1">Quiz 1 set: Weeks 1–3</option><option value="q2">Quiz 2 set: Weeks 4–7 (Week 7 is on the mock)</option><option value="all">Everything so far</option>';
 function weekOptions(has) { return WEEK_NUMS.filter(n => weekTopics(n).some(t => has(t.id))).map(n => '<option value="w' + n + '">Week ' + n + ': ' + weekTopics(n).map(t => esc(t.title)).join(" + ") + '</option>').join(""); }
 fcTopic.innerHTML = scopeOptions + weekOptions(id => CARDS.some(c => c.topic === id));
 function inScope(topic, scope) {
   if (scope === "all") return true;
   if (scope === "mid") return topicById[topic].wk <= 8 && topic !== "t6";
+  if (scope === "fin") return hasNotes(topicById[topic]);
   if (/^q\d$/.test(scope)) { const n = +scope.slice(1), t = topicById[topic]; return t.quiz === n || t.also === n; }
   if (/^w\d+$/.test(scope)) return topicById[topic].wk === +scope.slice(1);
   return topic === scope;
@@ -3414,7 +3999,7 @@ document.getElementById("fcLearning").onclick = () => mark(false);
 document.getElementById("fcShuffle").onclick = () => buildDeck(true);
 fcTopic.onchange = () => { buildDeck(false); syncFcChips(); };
 function syncFcChips() { document.querySelectorAll("#fcWeekChips button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === fcTopic.value)); }
-document.getElementById("fcWeekChips").innerHTML = [["all", "All weeks"], ["mid", "Midterm (no Topic 6)"], ["q1", "Quiz 1 (Wk 1–3)"], ["q2", "Quiz 2 (Wk 4–7)"], ["q3", "Quiz 3 (Wk 7–11)"]].concat(WEEK_NUMS.filter(n => weekTopics(n).some(t => CARDS.some(c => c.topic === t.id))).map(n => ["w" + n, "Week " + n + " · " + CARDS.filter(c => topicById[c.topic].wk === n).length])).map(([v, l]) => '<button class="chip-btn" data-v="' + v + '" aria-pressed="false">' + l + '</button>').join("");
+document.getElementById("fcWeekChips").innerHTML = [["all", "All weeks"], ["fin", "Final (every topic)"], ["mid", "Midterm (no Topic 6)"], ["q1", "Quiz 1 (Wk 1–3)"], ["q2", "Quiz 2 (Wk 4–7)"], ["q3", "Quiz 3 (Wk 7–11)"]].concat(WEEK_NUMS.filter(n => weekTopics(n).some(t => CARDS.some(c => c.topic === t.id))).map(n => ["w" + n, "Week " + n + " · " + CARDS.filter(c => topicById[c.topic].wk === n).length])).map(([v, l]) => '<button class="chip-btn" data-v="' + v + '" aria-pressed="false">' + l + '</button>').join("");
 document.getElementById("fcWeekChips").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; fcTopic.value = b.dataset.v; buildDeck(false); syncFcChips(); });
 fcMode.onchange = () => buildDeck(false);
 
@@ -3456,10 +4041,10 @@ let wkScores = store.get("wkScores", {});
 function renderWeekGrid() {
   const cnt = ids => { const q = QUESTIONS.filter(x => ids.includes(x.topic)); return { tf: q.filter(x => x.type === "tf").length, mc: q.filter(x => x.type === "mc").length, es: ESSAY_OBJS.filter(e => ids.includes(e.topic)).length }; };
   const best = k => wkScores[k] != null ? '<span class="pill ' + (wkScores[k] >= 80 ? "good" : wkScores[k] >= 60 ? "warn" : "bad") + ' num">best ' + wkScores[k] + '%</span>' : '<span class="pill">not tried</span>';
-  const sets = [["mid", "Midterm review · all topics except Topic 6", "Open book · 20% · real format: 10 true/false + 30 multiple choice + 1 essay of 6"], ["q1", "Quiz 1 review · Weeks 1–3", "Written Oct 14"], ["q2", "Quiz 2 review · Weeks 4–7", "Written Oct 28 · Week 7 included because the mock quiz tests it"], ["q3", "Quiz 3 review · Weeks 7, 8 & 11", "Written Nov 25 · Week 11 not taught yet"]];
+  const sets = [["fin", "Final exam review · every topic, Weeks 1–12", "Final exam window Dec 7–18 · open book · 30% · practice format is 20 true/false + 40 multiple choice (the real format isn't published here)"], ["mid", "Midterm review · all topics except Topic 6", "Open book · 20% · real format: 10 true/false + 30 multiple choice + 1 essay of 6"], ["q1", "Quiz 1 review · Weeks 1–3", "Written Oct 14"], ["q2", "Quiz 2 review · Weeks 4–7", "Written Oct 28 · Week 7 included because the mock quiz tests it"], ["q3", "Quiz 3 review · Weeks 7, 8 & 11", "Written Nov 25"]];
   let h = sets.map(([k, t, sub]) => { const ids = TOPICS.filter(x => inScope(x.id, k)).map(x => x.id), c = cnt(ids);
-    return '<div class="wk-card span"><div class="panel-head"><span class="wk-title">' + t + '</span>' + best(k) + '</div><span class="muted" style="font-size:.85rem">' + sub + ' · ' + c.tf + ' true/false · ' + c.mc + ' multiple choice · ' + c.es + ' essays</span><div class="btn-row"><button class="btn primary" data-wkstart="' + k + '" data-fmt="mock">' + (k === "mid" ? "Practice midterm" : "Real-quiz format") + ' (' + mockFmt(k).join(" + ") + ')</button><button class="btn" data-wkstart="' + k + '" data-fmt="mixed">Every question</button><button class="btn" data-wkstart="' + k + '" data-fmt="essay">Essays</button></div></div>'; }).join("");
-  h += [1, 2, 3, 4, 5, 6, 7, 8].map(n => { const ts = weekTopics(n), ids = ts.map(t => t.id), c = cnt(ids), has = c.tf + c.mc > 0;
+    return '<div class="wk-card span"><div class="panel-head"><span class="wk-title">' + t + '</span>' + best(k) + '</div><span class="muted" style="font-size:.85rem">' + sub + ' · ' + c.tf + ' true/false · ' + c.mc + ' multiple choice · ' + c.es + ' essays</span><div class="btn-row"><button class="btn primary" data-wkstart="' + k + '" data-fmt="mock">' + (k === "mid" ? "Practice midterm" : k === "fin" ? "Practice final" : "Real-quiz format") + ' (' + mockFmt(k).join(" + ") + ')</button><button class="btn" data-wkstart="' + k + '" data-fmt="mixed">Every question</button><button class="btn" data-wkstart="' + k + '" data-fmt="essay">Essays</button></div></div>'; }).join("");
+  h += [1, 2, 3, 4, 5, 6, 7, 8, 11, 12].map(n => { const ts = weekTopics(n), ids = ts.map(t => t.id), c = cnt(ids), has = c.tf + c.mc > 0;
     return '<div class="wk-card' + (has ? "" : " off") + '"><div class="panel-head"><span class="wk-title">Week ' + n + '</span>' + (has ? best("w" + n) : '<span class="pill">' + noNotesLabel(ts[0]) + '</span>') + '</div><span class="label">' + WEEK_INFO[n].dates + '</span><span style="font-size:.9rem;font-weight:500">' + ts.map(t => esc(t.title)).join(" + ") + '</span>' +
       (has ? '<span class="muted" style="font-size:.82rem">' + c.tf + ' T/F · ' + c.mc + ' MC' + (c.es ? ' · ' + c.es + ' essay' + (c.es > 1 ? "s" : "") : "") + '</span><div class="btn-row"><button class="btn primary" data-wkstart="w' + n + '" data-fmt="mixed">Start</button>' + (c.es ? '<button class="btn" data-wkstart="w' + n + '" data-fmt="essay">Essays</button>' : "") + '</div>' : '<span class="muted" style="font-size:.82rem">' + (ts[0].status === "nodeck" ? "No slide deck this week, so no questions." : "Questions get added after this week is taught.") + '</span>') + '</div>'; }).join("");
   document.getElementById("weekGrid").innerHTML = h;
@@ -3523,7 +4108,7 @@ function finish(early) {
   const byWeek = {};
   Object.entries(byTopic).forEach(([t, [s, n]]) => { const w = topicById[t].wk; (byWeek[w] = byWeek[w] || [0, 0]); byWeek[w][0] += s; byWeek[w][1] += n; });
   Object.entries(byWeek).forEach(([w, [s, n]]) => { if (n >= 3) { const v = Math.round(s / n * 100); if (wkScores["w" + w] == null || v > wkScores["w" + w]) wkScores["w" + w] = v; } });
-  if (/^(q\d|mid)$/.test(run.scope) && total >= 5 && (wkScores[run.scope] == null || p > wkScores[run.scope])) wkScores[run.scope] = p;
+  if (/^(q\d|mid|fin)$/.test(run.scope) && total >= 5 && (wkScores[run.scope] == null || p > wkScores[run.scope])) wkScores[run.scope] = p;
   store.set("wkScores", wkScores);
   const now = new Date();
   attempts.push({ label: run.label, score, total, pct: p, when: fmt(now) + " " + now.toTimeString().slice(0, 5) }); attempts = attempts.slice(-30); store.set("history", attempts);
